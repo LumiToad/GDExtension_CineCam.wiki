@@ -12,3 +12,7 @@ These classes are useable in the Godot Engine
 | Class | Header file | Source file |
 | --- | --- | --- |
 | [CineCam2D](#) | [cinecam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.h) | [cinecam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.cpp) |
+
+### Legal
+> Copyright(c) 2014 - present Godot Engine contributors(see AUTHORS.md), Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.<br />
+> CineCam GDExtension made by Lukas Schmidt (https://github.com/lumitoad/)
