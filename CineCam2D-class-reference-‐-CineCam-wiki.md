@@ -17,7 +17,7 @@ This is the GDExtension Main camera for the 2D Space.
 #### Methods
 | Return | Method |
 | :-- | :-- |
-| _void _ | [shake_cam(strength : _float_, duration : _float_)](#shake_cam) |
+| _void_ | [shake_cam(strength : _float_, duration : _float_)](#shake_cam) |
 
 #### Signals
 > * shake_ended() \
