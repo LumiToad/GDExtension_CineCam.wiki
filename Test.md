@@ -22,6 +22,12 @@ Description 5. line \
 | :-- | :-- |
 
 #### Signals
+> * signal signal_a() \
+> \
+> The description of a signal.\
+> Second Line.\
+> Second Line.\
+> Second Line.\
 
 #### Enumerations> * _enum_ : \
 > \
