@@ -1,4 +1,4 @@
-Welcome to the wiki for the GDExtension CineCam for the Godot game engine!
+Welcome to the wiki for the [GDExtension](https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/index.html) CineCam for the Godot game engine!
 
 Developed for Godot Engine 4.1.3, tested with 4.2.1.<br />
 Available for Windows and Linux/Unix - 32/64 bit
