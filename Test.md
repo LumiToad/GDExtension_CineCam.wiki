@@ -8,7 +8,7 @@ Description 1. line \
 Description 2. line \
 Description 3. line \
 Description 4. line \
-Description 5. line \
+Description 5. line 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
