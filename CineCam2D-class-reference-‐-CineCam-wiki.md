@@ -1,11 +1,13 @@
 ### CineCam2D
 > Inherits: Camera2D < Node2D < CanvasItem < Node < Object
 
-This help document refers to CineCam2D!
 #### Description
+
+This help document refers to CineCam2D! \
 This is the GDExtension Main camera for the 2D Space.
 
 #### Links
+[Something](#)
 [Something](#)
 
 #### Properties
