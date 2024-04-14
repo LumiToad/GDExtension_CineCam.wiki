@@ -24,6 +24,19 @@ Description 5. line
 
 | Return | Method | 
 | :-- | :-- |
+| _void_ | [_set_property_b(value : float):()](#_set_property_b(value : float):)
+| _float_ | [_get_property_b() -> float:()](#_get_property_b() -> float:)
+| _void_ | [_set_property_a(value : float):()](#_set_property_a(value : float):)
+| _float _ | [_get_property_a() -> float: ()](#_get_property_a() -> float: )
+| _Variant_ | [function_c(value_a : int) -> Variant:(> function_c description [br]\
+> second line\
+)](#function_c(value_a : int) -> Variant:)
+| _void_ | [function_b(value_a : String, value_b : float):(> function_b description [br]\
+> second line\
+)](#function_b(value_a : String, value_b : float):)
+| _void_ | [function_a():(> function_a description [br]\
+> second line\
+)](#function_a():)
 
 #### Signals
 > * signal signal_a() \
