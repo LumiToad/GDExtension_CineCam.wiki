@@ -19,24 +19,16 @@ Description 5. line
 
 | Type | Property | Hint | 
 | :-- | :-- | :-- | 
+| _float_ | [property_a](#property_a) | - |
+| _float_ | [property_b](#property_b) | - |
 
 #### Methods
 
 | Return | Method | 
 | :-- | :-- |
-| _void_ | [_set_property_b(value : float):()](#_set_property_b(value : float):)
-| _float_ | [_get_property_b() -> float:()](#_get_property_b() -> float:)
-| _void_ | [_set_property_a(value : float):()](#_set_property_a(value : float):)
-| _float _ | [_get_property_a() -> float: ()](#_get_property_a() -> float: )
-| _Variant_ | [function_c(value_a : int) -> Variant:(> function_c description [br]\
-> second line\
-)](#function_c(value_a : int) -> Variant:)
-| _void_ | [function_b(value_a : String, value_b : float):(> function_b description [br]\
-> second line\
-)](#function_b(value_a : String, value_b : float):)
-| _void_ | [function_a():(> function_a description [br]\
-> second line\
-)](#function_a():)
+| _void_ | [function_a()](#function_a) |
+| _void_ | [function_b(value_a : String, value_b : float)](#function_b) |
+| _Variant_ | [function_c(value_a : int)](#function_c) |
 
 #### Signals
 > * signal signal_a() \
@@ -48,8 +40,18 @@ Description 5. line
 
 #### Enumerations
 
-> * _enum_ : \
+> * _enum_ Enum_A: \
 > \
 > : \
 > \
+> ' enum Enum_A{ \ >  \
+> ' 	## Entry Description A.ONE \ >  \
+> ' 	ONE = 1 \ > 	Entry Description A.ONE \
+> ' 	## Entry Description A.TWO \ >  \
+> ' 	TWO = 2 \ > 	Entry Description A.TWO \
+> ' 	## Entry Description A.THREE \ >  \
+> ' 	THREE = 3 \ > 	Entry Description A.THREE \
+> ' 	## Entry Description A.FOUR \ >  \
+> ' 	FOUR = 4 \ > 	Entry Description A.FOUR \
+> ' } \ >  \
 #### Constants
