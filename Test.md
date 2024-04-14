@@ -15,10 +15,14 @@ Description 5. line
 [Link2](https://www.linkedin.com/in/LumiToad/) \
 [Link3](https://github.com/LumiToad)
 
-#### Properties| Type| Property | Hint | 
- | :-- | :-- | :-- | 
+#### Properties
 
-#### Methods| Return | Method |
+| Type | Property | Hint | 
+| :-- | :-- | :-- | 
+
+#### Methods
+
+| Return | Method | 
 | :-- | :-- |
 
 #### Signals
@@ -29,7 +33,9 @@ Description 5. line
 > Second Line.\
 > Second Line.\
 
-#### Enumerations> * _enum_ : \
+#### Enumerations
+
+> * _enum_ : \
 > \
 > : \
 > \
