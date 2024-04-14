@@ -26,6 +26,26 @@ This is the GDExtension Main camera for the 2D Space.
 > more description \
 > even more description
 
+#### Enumerations
+> * _enum_ SomeEnum: \
+> \
+> ' ENUM_CONSTANT_A = 0 \
+> Enum Description A \
+> ' ENUM_CONSTANT_B = 1 \
+> Enum Description B \
+> ' ENUM_CONSTANT_C = 2 \
+> Enum Description C
+
+#### Constants
+> * _const_ \
+> \
+> ' INTERGER_CONSTANT_A = 10 \
+> Constant Description A \
+> ' INTERGER_CONSTANT_B = 20 \
+> Constant Description B \
+> ' INTERGER_CONSTANT_C = 30 \
+> Constant Description C
+
 #### Property Description
 
 > * _float_ <a id="shake_strength">shake_strength</a> \
