@@ -13,7 +13,7 @@ Description 5. line
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
 [Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad) \
+[Link3](https://github.com/LumiToad)
 
 #### Properties| Type| Property | Hint | 
  | :-- | :-- | :-- | 
