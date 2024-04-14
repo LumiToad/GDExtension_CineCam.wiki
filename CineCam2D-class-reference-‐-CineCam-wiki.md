@@ -9,13 +9,41 @@ This is the GDExtension Main camera for the 2D Space.
 [Something](#)
 
 #### Properties
-| Class | Property | Getter | Setter | Description |
-| --- | --- | --- | --- | --- |
-| _float_ | shake_strength | get_shake_strength() | set_shake_strength(value) | strength description |
-| _float_ | shake_duration | get_shake_duration() | set_shake_duration(value) | duration description |
+| Type| Property | Hint |
+| :-- | :-- | :-- |
+| _float_ | [shake_strength](#shake_strength) | - |
+| _float_ | [shake_duration](#shake_duration) | - |
 
 #### Methods
 | Return | Method |
-| --- | --- |
-| _void _ | shake_cam(strength : _float_, duration : _float_) |
+| :-- | :-- |
+| _void _ | [shake_cam(strength : _float_, duration : _float_)](#shake_cam) |
 
+#### Signals
+> * shake_ended() \
+> \
+> shake_ended description \
+> more description \
+> even more description
+
+#### Property Description
+
+> * _float_ <a id="shake_strength">shake_strength</a> \
+> set_shake_strength(value) \
+> get_shake_strenght() \
+> \
+> strength description
+
+> * _float_ <a id="shake_duration">shake_duration</a> \
+> set_shake_duration(value) \
+> get_shake_duration() \
+> \
+> duration description
+
+#### Method Descriptions
+
+> * _void_ <a id="shake_cam">shake_cam()</a> \
+> set_shake_duration(value) \
+> get_shake_duration() \
+> \
+> shake_cam description
