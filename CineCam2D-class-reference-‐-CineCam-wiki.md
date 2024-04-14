@@ -63,7 +63,5 @@ This is the GDExtension Main camera for the 2D Space.
 #### Method Descriptions
 
 > * _void_ <a id="shake_cam">shake_cam()</a> \
-> set_shake_duration(value) \
-> get_shake_duration() \
 > \
 > shake_cam description
