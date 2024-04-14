@@ -11,7 +11,7 @@ Available for Windows and Linux/Unix - 32/64 bit
 These classes are useable in the Godot Engine
 | Class | Header file | Source file |
 | --- | --- | --- |
-| [CineCam2D](#) | [cinecam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.h) | [cinecam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.cpp) |
+| [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [cinecam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.h) | [cinecam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.cpp) |
 
 ### Legal
 > Copyright(c) 2014 - present Godot Engine contributors(see AUTHORS.md), Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur.<br />
