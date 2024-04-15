@@ -34,10 +34,6 @@ and tweened blending.
 
 
 
-#### Enumerations
-
-#### Constants
-
 
 #### Property Description
 
@@ -45,14 +41,14 @@ and tweened blending.
 > [SET] _set_shake_strength(value) \
 > [GET] _get_shake_strength() \
 \
-> property_a description 
+> Last set shake strength. 
 
 > * _float_ <a id="shake_duration">shake_duration<a/> \
 > [SET] _set_shake_duration(value) \
 > [GET] _get_shake_duration() \
 \
-> property_b description \
-> second line 
+> current timer of shake duration in seconds \
+> will decrease over time 
 
 
 
@@ -64,7 +60,3 @@ and tweened blending.
 > Takes a strength and a duration in seconds. \
 
 
-asd \
-asd \
-asd \
-asd \
