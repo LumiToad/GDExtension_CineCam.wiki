@@ -1,69 +1,70 @@
-### CineCam2D
-> Inherits: Camera2D < Node2D < CanvasItem < Node < Object
+### H_CineCam2D
+> Inherits: Camera2D < Node2D < CanvasItem < Node < Object
 
 #### Description
 
-This help document refers to CineCam2D! \
-This is the GDExtension Main camera for the 2D Space.
-
+This help document refers to [CineCam2D] class! \
+Main Camera for the CineCam2D. \
+Features include camera shaking, camera scrolls to virtual cameras \
+and tweened blending. 
+ 
 #### Links
-[Something](#)
-[Something](#)
+[Link1](https://lnk.bio/LumiToad) \
+[Link2](https://www.linkedin.com/in/LumiToad/) \
+[Link3](https://github.com/LumiToad)
 
 #### Properties
-| Type| Property | Hint |
-| :-- | :-- | :-- |
+
+| Type | Property | Hint | 
+| :-- | :-- | :-- | 
 | _float_ | [shake_strength](#shake_strength) | - |
 | _float_ | [shake_duration](#shake_duration) | - |
 
 #### Methods
-| Return | Method |
+
+| Return | Method | 
 | :-- | :-- |
-| _void_ | [shake_cam(strength : _float_, duration : _float_)](#shake_cam) |
+| _void_ | [shake_cam(strength : float, duration : float)](#shake_cam) |
 
 #### Signals
-> * shake_ended() \
-> \
-> shake_ended description \
-> more description \
-> even more description
+> * _signal_ shake_ended()\
+\
+> Emitted, wenn the camera shake is finished. \
+> Has no parameter or return
+
+
 
 #### Enumerations
-> * _enum_ SomeEnum: \
-> \
-> ' ENUM_CONSTANT_A = 0 \
-> Enum Description A \
-> ' ENUM_CONSTANT_B = 1 \
-> Enum Description B \
-> ' ENUM_CONSTANT_C = 2 \
-> Enum Description C
 
 #### Constants
-> * _const_ \
-> \
-> ' INTERGER_CONSTANT_A = 10 \
-> Constant Description A \
-> ' INTERGER_CONSTANT_B = 20 \
-> Constant Description B \
-> ' INTERGER_CONSTANT_C = 30 \
-> Constant Description C
+
 
 #### Property Description
 
-> * _float_ <a id="shake_strength">shake_strength</a> \
-> set_shake_strength(value) \
-> get_shake_strenght() \
-> \
-> strength description
+> * _float_ <a id="shake_strength">shake_strength<a/> \
+> [SET] _set_shake_strength(value) \
+> [GET] _get_shake_strength() \
+\
+> property_a description 
 
-> * _float_ <a id="shake_duration">shake_duration</a> \
-> set_shake_duration(value) \
-> get_shake_duration() \
-> \
-> duration description
+> * _float_ <a id="shake_duration">shake_duration<a/> \
+> [SET] _set_shake_duration(value) \
+> [GET] _get_shake_duration() \
+\
+> property_b description \
+> second line 
+
+
 
 #### Method Descriptions
 
-> * _void_ <a id="shake_cam">shake_cam()</a> \
-> \
-> shake_cam description
+> * _void_ <a id="shake_cam">shake_cam(strength : float, duration : float)</a>\
+\
+> Shakes the cam. \
+> Takes a strength and a duration in seconds. \
+
+
+asd \
+asd \
+asd \
+asd \
