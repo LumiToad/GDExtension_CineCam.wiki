@@ -31,27 +31,96 @@ Description 5. line
 | _Variant_ | [function_c(value_a : int)](#function_c) |
 
 #### Signals
-> * signal signal_a() \
-> \
-> The description of a signal.\
-> Second Line.\
-> Second Line.\
-> Second Line.\
+> * _signal_ signal_a()\
+\
+> The description of a signal. \
+> Second Line. \
+> Third Line. \
+> Fourth Line
+
+> * _signal_ signal_b()\
+\
+> The description of a signal. \
+> Second Line. \
+> Third Line. \
+> Fourth Line
+
+
 
 #### Enumerations
 
 > * _enum_ Enum_A: \
 > \
-> : \
+> Description of the entire enum. \
+> Description of the entire enum. \
+> Description of the entire enum. \
+> Description of the entire enum. \
+> Description of the entire enum. \
 > \
-> ' enum Enum_A{ \ >  \
-> ' 	## Entry Description A.ONE \ >  \
-> ' 	ONE = 1 \ > 	Entry Description A.ONE \
-> ' 	## Entry Description A.TWO \ >  \
-> ' 	TWO = 2 \ > 	Entry Description A.TWO \
-> ' 	## Entry Description A.THREE \ >  \
-> ' 	THREE = 3 \ > 	Entry Description A.THREE \
-> ' 	## Entry Description A.FOUR \ >  \
-> ' 	FOUR = 4 \ > 	Entry Description A.FOUR \
-> ' } \ >  \
+\
+> ' ONE = 1, \
+> Entry Description A.ONE \
+> second line\
+> ' TWO = 2, \
+> Entry Description A.TWO\
+> ' THREE = 3, \
+> Entry Description A.THREE\
+> ' FOUR = 4 \
+> Entry Description A.FOUR
+
+> * _enum_ Enum_B: \
+> \
+> Description of the entire enum.> \
+\
+> ' ONE = 1, \
+> Entry Description A.ONE\
+> ' TWO = 2, \
+> Entry Description A.TWO
+
 #### Constants
+
+> * CONST_A = 0.0 \
+\
+> Test 1 \
+> Test 2
+
+> * CONST_B = 10.0 \
+\
+> Test 1
+
+
+#### Property Description
+
+> * _float_ <a id="property_a">property_a<a/> \
+> [SET] _set_property_a(value) \
+> [GET] _get_property_a() \
+\
+> property_a description 
+
+> * _float_ <a id="property_b">property_b<a/> \
+> [SET] _set_property_b(value) \
+> [GET] _get_property_b() \
+\
+> property_b description \
+> second line 
+
+
+
+#### Method Descriptions
+
+> * _void_ <a id="function_a">function_a()</a>\
+\
+> function_a description \
+> second line
+
+> * _void_ <a id="function_b">function_b(value_a : String, value_b : float)</a>\
+\
+> function_b description \
+> second line \
+> third line
+
+> * _Variant_ <a id="function_c">function_c(value_a : int)</a>\
+\
+> function_c description \
+> second line
+
