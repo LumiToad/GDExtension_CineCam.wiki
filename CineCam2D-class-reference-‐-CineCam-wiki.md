@@ -1,11 +1,11 @@
-### H_CineCam2D
+### CineCam2D
 > Inherits: Camera2D < Node2D < CanvasItem < Node < Object
 
 #### Description
 
 This help document refers to [CineCam2D] class! \
 Main Camera for the [CineCam2D]. \
-Features include camera shaking, camera blending to [H_VirtualCam2D], targeting [H_CamTarget2D] and more. 
+Features include camera shaking, camera blending to [VirtualCam2D], targeting [CamTarget2D] and more. 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
@@ -16,9 +16,9 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 
 | Type | Property | Hint | 
 | :-- | :-- | :-- | 
-| _H_BlendData2D_ | [blend_data](#blend_data) | - |
+| _BlendData2D_ | [blend_data](#blend_data) | - |
 | _bool=false_ | [blend_pause](#blend_pause) | default: false |
-| _H_CamSequence2D_ | [current_sequence](#current_sequence) | - |
+| _CamSequence2D_ | [current_sequence](#current_sequence) | - |
 | _FollowMode=0_ | [follow_mode](#follow_mode) | default: 0 |
 | _bool=false_ | [follow_prio_pause](#follow_prio_pause) | default: false |
 | _bool=false_ | [follow_target_pause](#follow_target_pause) | default: false |
@@ -29,22 +29,22 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 | _float=0.0_ | [shake_rotation_intensity](#shake_rotation_intensity) | default: 0.0 |
 | _float=0.0_ | [shake_zoom_duration](#shake_zoom_duration) | default: 0.0 |
 | _Vector2=Vector2()_ | [shake_zoom_intensity](#shake_zoom_intensity) | default: Vector2(0, 0) |
-| _H_CamTarget2D_ | [target](#target) | - |
+| _CamTarget2D_ | [target](#target) | - |
 
 #### Methods
 
 | Return | Method | 
 | :-- | :-- |
-| _String _ | [apply_vcam2D_data(vcam2D: H_VirtualCam2D)](#apply_vcam2D_data) |
-| _void_ | [blend_to(vcam2D : H_VirtualCam2D, blend_data : H_BlendData2D)](#blend_to) |
-| _H_VirtualCam2D_ | [find_vcam_by_id(id : String)](#find_vcam_by_id) |
+| _String _ | [apply_vcam2D_data(vcam2D: VirtualCam2D)](#apply_vcam2D_data) |
+| _void_ | [blend_to(vcam2D : VirtualCam2D, blend_data : BlendData2D)](#blend_to) |
+| _VirtualCam2D_ | [find_vcam_by_id(id : String)](#find_vcam_by_id) |
 | _float_ | [full_blend_duration()](#full_blend_duration) |
 | _void_ | [init_default_blend_data()](#init_default_blend_data) |
 | _void_ | [pause_blend()](#pause_blend) |
 | _void_ | [pause_follow_prio()](#pause_follow_prio) |
 | _void_ | [pause_follow_target()](#pause_follow_target) |
 | _void_ | [prioritized_vcam()](#prioritized_vcam) |
-| _void_ | [reposition_to_vcam(vcam : H_VirtualCam2D)](#reposition_to_vcam) |
+| _void_ | [reposition_to_vcam(vcam : VirtualCam2D)](#reposition_to_vcam) |
 | _void_ | [resume_blend()](#resume_blend) |
 | _void_ | [resume_follow_prio()](#resume_follow_prio) |
 | _void_ | [resume_follow_target()](#resume_follow_target) |
@@ -61,45 +61,45 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 | _void_ | [start_sequence_at(backwards : bool = false, index : int = 0)](#start_sequence_at) |
 | _void_ | [toggle_follow_prio()](#toggle_follow_prio) |
 | _void_ | [toggle_follow_target()](#toggle_follow_target) |
-| _H_CamSequence2D_ | [get_current_sequence()](#get_current_sequence) |
-| _void_ | [set_current_sequence(value : H_CamSequence2D)](#set_current_sequence) |
+| _CamSequence2D_ | [get_current_sequence()](#get_current_sequence) |
+| _void_ | [set_current_sequence(value : CamSequence2D)](#set_current_sequence) |
 | _FollowMode_ | [get_follow_mode()](#get_follow_mode) |
 | _void_ | [set_follow_mode(value : FollowMode)](#set_follow_mode) |
 | _bool_ | [is_follow_prio_paused()](#is_follow_prio_paused) |
 | _void_ | [set_follow_prio_paused(value : bool)](#set_follow_prio_paused) |
 | _bool_ | [is_follow_target_paused()](#is_follow_target_paused) |
 | _void_ | [set_follow_target_paused(value : bool)](#set_follow_target_paused) |
-| _H_CamTarget2D_ | [get_target()](#get_target) |
-| _void_ | [set_target(value : H_CamTarget2D)](#set_target) |
+| _CamTarget2D_ | [get_target()](#get_target) |
+| _void_ | [set_target(value : CamTarget2D)](#set_target) |
 
 #### Signals
 > * _signal_ blend_completed()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.TARGET_BLEND]
+> Will not be emitted for [CineCam2D.FollowMode] [CineCam2D.TARGET_BLEND]
 
 > * _signal_ blend_paused()\
 \
 > Emitted when a blend is paused. \
-> Will not be emitted for [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.TARGET_BLEND]
+> Will not be emitted for [CineCam2D.FollowMode] [CineCam2D.TARGET_BLEND]
 
 > * _signal_ blend_resumed()\
 \
 > Emitted when a blend is resumed. \
-> Will not be emitted for [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.TARGET_BLEND]
+> Will not be emitted for [CineCam2D.FollowMode] [CineCam2D.TARGET_BLEND]
 
 > * _signal_ blend_started()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.TARGET_BLEND].
+> Will not be emitted for [CineCam2D.FollowMode] [CineCam2D.TARGET_BLEND].
 
 > * _signal_ prioritized_vcam2D_changed(vcam2D: Object, priority: int)()\
 \
-> Emitted when any registered [H_VirtualCam2D] priority became higher than the previously highest priority [H_VirtualCam2D]. \
- > Returns the [H_VirtualCam2D] with the now highest priority as an integer. \
-> See [member H_VirtualCam2D.priority]. \
+> Emitted when any registered [VirtualCam2D] priority became higher than the previously highest priority [VirtualCam2D]. \
+ > Returns the [VirtualCam2D] with the now highest priority as an integer. \
+> See [VirtualCam2D.priority]. \
 > \
-> It doesn't matter, if this [H_CineCam2D] acts on it.
+> It doesn't matter, if this [CineCam2D] acts on it.
 
 > * _signal_ sequence_completed()\
 \
@@ -109,56 +109,56 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > * _signal_ sequence_paused()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D] was paused. \
-> See [method H_CineCam2D.seq_pause]
+> See [method CineCam2D.seq_pause]
 
 > * _signal_ sequence_resumed()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D] was resumed. \
-> See [method H_CineCam2D.seq_resume]
+> See [method CineCam2D.seq_resume]
 
 > * _signal_ sequence_started()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D] was started. See: \
-> - [method H_CineCam2D.start_sequence] \
-> - [method H_CineCam2D.start_sequence_at] \
-> - [method H_CineCam2D.seq_blend_to] \
-> - [method H_CineCam2D.seq_blend_prev] \
-> - [method H_CineCam2D.seq_blend_prev
+> - [method CineCam2D.start_sequence] \
+> - [method CineCam2D.start_sequence_at] \
+> - [method CineCam2D.seq_blend_to] \
+> - [method CineCam2D.seq_blend_prev] \
+> - [method CineCam2D.seq_blend_prev
 
 > * _signal_ sequence_stopped()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D] was stopped. \
-> See [method H_CineCam2D.seq_stop]
+> See [method CineCam2D.seq_stop]
 
 > * _signal_ shake_offset_ended()\
 \
 > Emitted when the camera shake, using its offset, has ended. \
-> See [method H_CineCam2D.shake_offset]
+> See [method CineCam2D.shake_offset]
 
 > * _signal_ shake_offset_started()\
 \
 > Emitted when the camera shake, using its offset, is started. \
-> See [method H_CineCam2D.shake_offset]
+> See [method CineCam2D.shake_offset]
 
 > * _signal_ shake_rotation_ended()\
 \
 > Emitted when the camera shake, using its rotation, has ended. \
-> See [method H_CineCam2D.shake_rotation]
+> See [method CineCam2D.shake_rotation]
 
 > * _signal_ shake_rotation_started()\
 \
 > Emitted when the camera shake, using its rotation, has started. \
-> See [method H_CineCam2D.shake_rotation]
+> See [method CineCam2D.shake_rotation]
 
 > * _signal_ shake_zoom_ended()\
 \
 > Emitted when the camera shake, using its zoom, has ended. \
-> See [method H_CineCam2D.shake_zoom]
+> See [method CineCam2D.shake_zoom]
 
 > * _signal_ shake_zoom_started()\
 \
 > Emitted when the camera shake, using its zoom, has started. \
-> See [method H_CineCam2D.shake_zoom]
+> See [method CineCam2D.shake_zoom]
 
 
 
@@ -166,9 +166,9 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 
 > * _enum_  FollowMode: \
 > \
-> Setings for [member H_CineCam2D.follow_mode]. \
-> PRIO refers to the [H_VirtualCam2D] with the highest priority in the [SceneTree] only! \
-> TARGET is for [H_CamTarget2D] if it is set in [member H_CineCam2D.target]! \
+> Setings for [CineCam2D.follow_mode]. \
+> PRIO refers to the [VirtualCam2D] with the highest priority in the [SceneTree] only! \
+> TARGET is for [CamTarget2D] if it is set in [CineCam2D.target]! \
 > \
 \
 > ' OFF = 0, \
@@ -181,8 +181,8 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > Will follow it once. \
 \
 > ' PRIO_BLEND = 3, \
-> Will blend towards it once, using the data from [member H_VirtualCam2D.blend_data]. \
-> If none are given, [member H_CineCam2D.blend_data] will be used. \
+> Will blend towards it once, using the data from [VirtualCam2D.blend_data]. \
+> If none are given, [CineCam2D.blend_data] will be used. \
 \
 > ' TARGET = 4, \
 > Will constantly follow the target. \
@@ -194,12 +194,12 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 
 #### Property Description
 
-> * _H_BlendData2D_ <a id="blend_data">blend_data<a/> \
+> * _BlendData2D_ <a id="blend_data">blend_data<a/> \
 > [SET] _set_blend_data(value) \
 > [GET] _get_blend_data() \
 \
 > The default blending data for this CineCam2D. \
-> Only used as default value for blending to [H_VirtualCam2D] and only if it has no [H_BlendData2D] set. \
+> Only used as default value for blending to [VirtualCam2D] and only if it has no [BlendData2D] set. \
  
 
 > * _bool=false_ <a id="blend_pause">blend_pause<a/> \
@@ -207,14 +207,14 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > [GET] _is_blend_paused() \
 \
 > Getter / Setter for pausing the tween that is used for camera blends. \
-> See [method H_CineCam2D.pause_blend]. \
+> See [method CineCam2D.pause_blend]. \
  
 
-> * _H_CamSequence2D_ <a id="current_sequence">current_sequence<a/> \
+> * _CamSequence2D_ <a id="current_sequence">current_sequence<a/> \
 > [SET] set_current_sequence(value) \
 > [GET] get_current_sequence() \
 \
-> Getter / Setter for the current [H_CamSequence2D]. \
+> Getter / Setter for the current [CamSequence2D]. \
  
 
 > * _FollowMode=0_ <a id="follow_mode">follow_mode<a/> \
@@ -222,7 +222,7 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > [GET] get_follow_mode() \
 \
 > Getter / Setter for the current follow mode property. \
-> See [enum H_CineCam2D.FollowMode] \
+> See [CineCam2D.FollowMode] \
  
 
 > * _bool=false_ <a id="follow_prio_pause">follow_prio_pause<a/> \
@@ -236,7 +236,7 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > [GET] is_follow_target_paused() \
 \
 > Getter / Setter for pausing the follow target feature. \
-> See [constant H_CineCam2D.TARGET], [constant H_CineCam2D.TARGET] and [method H_CineCam2D.pause_follow_target]. \
+> See [CineCam2D.TARGET], [CineCam2D.TARGET] and [method CineCam2D.pause_follow_target]. \
  
 
 > * _bool=false_ <a id="sequence_pause">sequence_pause<a/> \
@@ -244,7 +244,7 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > [GET] _is_seq_paused() \
 \
 > Getter / Setter for pausing the camera sequence feature. \
-> See [H_CamSequence2D] and [method H_CineCam2D.start_sequence]. \
+> See [CamSequence2D] and [method CineCam2D.start_sequence]. \
  
 
 > * _float=0.0_ <a id="shake_offset_duration">shake_offset_duration<a/> \
@@ -295,107 +295,107 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > Can be increased during a shake to increase its intensity. \
  
 
-> * _H_CamTarget2D_ <a id="target">target<a/> \
+> * _CamTarget2D_ <a id="target">target<a/> \
 > [SET] set_target(value) \
 > [GET] get_target() \
 \
-> Getter / Setter for the current [H_CamTarget2D]. \
+> Getter / Setter for the current [CamTarget2D]. \
  
 
 
 
 #### Method Descriptions
 
-> * _String _ <a id="apply_vcam2D_data">apply_vcam2D_data(vcam2D: H_VirtualCam2D)</a>\
+> * _String _ <a id="apply_vcam2D_data">apply_vcam2D_data(vcam2D: VirtualCam2D)</a>\
 \
-> Applies all data from the given [H_VirtualCam2D] under Camera2D Section to this [H_CineCam2D]. \
+> Applies all data from the given [VirtualCam2D] under Camera2D Section to this [CineCam2D]. \
 
 
-> * _void_ <a id="blend_to">blend_to(vcam2D : H_VirtualCam2D, blend_data : H_BlendData2D)</a>\
+> * _void_ <a id="blend_to">blend_to(vcam2D : VirtualCam2D, blend_data : BlendData2D)</a>\
 \
-> Blends towards the given [H_VirtualCam2D], using the given [H_BlendData2D]. \
-> You can use [member H_CineCam2D.blend_data], [member H_VirtualCam2D.blend_data] or data from any other source. \
+> Blends towards the given [VirtualCam2D], using the given [BlendData2D]. \
+> You can use [CineCam2D.blend_data], [VirtualCam2D.blend_data] or data from any other source. \
 
 
-> * _H_VirtualCam2D_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
+> * _VirtualCam2D_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
 \
-> Returns the first [H_VirtualCam2D] with the given id. \
-> Will only search registered [H_VirtualCam2D]. \
-> See [member H_VirtualCam2D.vcam_id]. \
+> Returns the first [VirtualCam2D] with the given id. \
+> Will only search registered [VirtualCam2D]. \
+> See [VirtualCam2D.vcam_id]. \
 
 
 > * _float_ <a id="full_blend_duration">full_blend_duration()</a>\
 \
 > Returns the full duration of the current blend. \
-> This is either [member H_BlendData2D.blend_by_value] if [member H_BlendData2D.blend_by] is set to [constant H_BlendData2D.DURATION] \
-> or a calculated duration, if set to [constant H_BlendData2D.SPEED]. \
+> This is either [BlendData2D.blend_by_value] if [BlendData2D.blend_by] is set to [BlendData2D.DURATION] \
+> or a calculated duration, if set to [BlendData2D.SPEED]. \
 > Will return -1 if the blend has not started yet. \
 
 
 > * _void_ <a id="init_default_blend_data">init_default_blend_data()</a>\
 \
-> Sets [member H_CineCam2D.blend_data] to the default data. \
+> Sets [CineCam2D.blend_data] to the default data. \
 
 
 > * _void_ <a id="pause_blend">pause_blend()</a>\
 \
 > This will pause the currently running blend. \
-> Will only affect [method H_CineCam2D.blend_to], [constant H_CineCam2D.PRIO_BLEND] or anything from [H_CamSequence2D]. \
+> Will only affect [method CineCam2D.blend_to], [CineCam2D.PRIO_BLEND] or anything from [CamSequence2D]. \
  
 
 > * _void_ <a id="pause_follow_prio">pause_follow_prio()</a>\
 \
 > This will pause the follow priority feature. \
-> See [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.PRIO]. \
+> See [CineCam2D.FollowMode] [CineCam2D.PRIO]. \
  
 
 > * _void_ <a id="pause_follow_target">pause_follow_target()</a>\
 \
 > This will pause the follow target and target blend feature. \
-> See [enum H_CineCam2D.FollowMode] [constant H_CineCam2D.TARGET] and [constant H_CineCam2D.TARGET_BLEND]. \
+> See [CineCam2D.FollowMode] [CineCam2D.TARGET] and [CineCam2D.TARGET_BLEND]. \
  
 
 > * _void_ <a id="prioritized_vcam">prioritized_vcam()</a>\
 \
-> Returns the prioritized [H_VirtualCam2D]. \
+> Returns the prioritized [VirtualCam2D]. \
 
 
-> * _void_ <a id="reposition_to_vcam">reposition_to_vcam(vcam : H_VirtualCam2D)</a>\
+> * _void_ <a id="reposition_to_vcam">reposition_to_vcam(vcam : VirtualCam2D)</a>\
 \
-> Will teleport this Camera instantly to the given [H_VirtualCam2D]. \
+> Will teleport this Camera instantly to the given [VirtualCam2D]. \
 
 
 > * _void_ <a id="resume_blend">resume_blend()</a>\
 \
 > Resumes the currently running blend, regardless of the current state. \
-> Will only affect [method H_CineCam2D.blend_to], [constant H_CineCam2D.PRIO_BLEND] or anything from [H_CamSequence2D]. \
+> Will only affect [method CineCam2D.blend_to], [CineCam2D.PRIO_BLEND] or anything from [CamSequence2D]. \
  
 
 > * _void_ <a id="resume_follow_prio">resume_follow_prio()</a>\
 \
 > Resumes the currently running priority blend, regardless of the current state. \
-> See [enum H_CineCam2D.FollowMode], [constant H_CineCam2D.PRIO]. \
+> See [CineCam2D.FollowMode], [CineCam2D.PRIO]. \
 
 
 > * _void_ <a id="resume_follow_target">resume_follow_target()</a>\
 \
 > Resumes the currently running target follow, regardless of the current state. \
-> See [enum H_CineCam2D.FollowMode], [constant H_CineCam2D.TARGET] and [constant H_CineCam2D.TARGET_BLEND]. \
+> See [CineCam2D.FollowMode], [CineCam2D.TARGET] and [CineCam2D.TARGET_BLEND]. \
 
 
 > * _void_ <a id="seq_blend_next">seq_blend_next()</a>\
 \
-> Blends to the next [H_VirtualCam2D] in the current [member H_CineCam2D.current_sequence]. \
+> Blends to the next [VirtualCam2D] in the current [CineCam2D.current_sequence]. \
 
 
 > * _void_ <a id="seq_blend_prev">seq_blend_prev()</a>\
 \
-> Blends to the previous [H_VirtualCam2D] in the current [member H_CineCam2D.current_sequence]. \
+> Blends to the previous [VirtualCam2D] in the current [CineCam2D.current_sequence]. \
 
 
 > * _void_ <a id="seq_blend_to">seq_blend_to(idx: int)</a>\
 \
-> Blends to the [H_VirtualCam2D] at the given index, in the current [member H_CineCam2D.current_sequence]. \
+> Blends to the [VirtualCam2D] at the given index, in the current [CineCam2D.current_sequence]. \
 
 
 > * _void_ <a id="seq_pause">seq_pause()</a>\
@@ -410,7 +410,7 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 
 > * _void_ <a id="seq_stop">seq_stop()</a>\
 \
-> Stops the current running sequence and resets its [member H_CamSequence2D.current_idx]. \
+> Stops the current running sequence and resets its [CamSequence2D.current_idx]. \
 
 
 > * _void_ <a id="shake_offset">shake_offset(intensity : Vector2, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)</a>\
@@ -433,34 +433,34 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 
 > * _void_ <a id="start_sequence">start_sequence(backwards : bool = false)</a>\
 \
-> Starts the sequence in [member H_CineCam2D.current_sequence]. \
+> Starts the sequence in [CineCam2D.current_sequence]. \
 > You can set the optional bool to true, to play the sequence in reverse. \
 
 
 > * _void_ <a id="start_sequence_at">start_sequence_at(backwards : bool = false, index : int = 0)</a>\
 \
-> Starts the sequence in [member H_CineCam2D.current_sequence] at the given index. \
+> Starts the sequence in [CineCam2D.current_sequence] at the given index. \
 > You can set the optional bool to true, to play the sequence in reverse. \
 
 
 > * _void_ <a id="toggle_follow_prio">toggle_follow_prio()</a>\
 \
 > Toggles the currently running priority blend, considering its current state. \
-> See [enum H_CineCam2D.FollowMode], [constant H_CineCam2D.PRIO]. \
+> See [CineCam2D.FollowMode], [CineCam2D.PRIO]. \
 
 
 > * _void_ <a id="toggle_follow_target">toggle_follow_target()</a>\
 \
 > Toggles the currently running target follow,  considering its current state. \
-> See [enum H_CineCam2D.FollowMode], [constant H_CineCam2D.TARGET] and [constant H_CineCam2D.TARGET_BLEND]. \
+> See [CineCam2D.FollowMode], [CineCam2D.TARGET] and [CineCam2D.TARGET_BLEND]. \
 
 
-> * _H_CamSequence2D_ <a id="get_current_sequence">get_current_sequence()</a>\
+> * _CamSequence2D_ <a id="get_current_sequence">get_current_sequence()</a>\
 \
 > Getter for current_sequence. \
 
 
-> * _void_ <a id="set_current_sequence">set_current_sequence(value : H_CamSequence2D)</a>\
+> * _void_ <a id="set_current_sequence">set_current_sequence(value : CamSequence2D)</a>\
 \
 > Setter for current_sequence. \
 
@@ -495,11 +495,11 @@ Features include camera shaking, camera blending to [H_VirtualCam2D], targeting 
 > Setter for follow_target_paused. \
 
 
-> * _H_CamTarget2D_ <a id="get_target">get_target()</a>\
+> * _CamTarget2D_ <a id="get_target">get_target()</a>\
 \
 > Getter for target. \
 
 
-> * _void_ <a id="set_target">set_target(value : H_CamTarget2D)</a>\
+> * _void_ <a id="set_target">set_target(value : CamTarget2D)</a>\
 \
 > Setter for target. \
