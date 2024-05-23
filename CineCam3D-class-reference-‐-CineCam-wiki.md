@@ -1,5 +1,5 @@
 ### CineCam3D
-> Inherits: Camera3D < Node3D < Node < Object
+> Inherits: Camera3D < Node3D < CanvasItem < Node < Object
 
 #### Description
 
@@ -21,14 +21,15 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 | _CamSequence3D_ | [current_sequence](#current_sequence) | - |
 | _FollowMode_ | [follow_mode](#follow_mode) | default: 0 |
 | _bool_ | [follow_prio_pause](#follow_prio_pause) | default: false |
-| _bool_ | [follow_target_pause](#follow_target_pause) | default: false |
+| _bool_ | [follow_target_pause](#follow_target_pause) | - |
+| _CamSequence3D_ | [look_at_target](#look_at_target) | default: false |
 | _bool_ | [sequence_pause](#sequence_pause) | default: false |
 | _float_ | [shake_offset_duration](#shake_offset_duration) | default: 0.0 |
-| _Vector3_ | [shake_offset_intensity](#shake_offset_intensity) | default: Vector3(0, 0) |
+| _Vector3_ | [shake_offset_intensity](#shake_offset_intensity) | default: Vector3(0, 0, 0) |
 | _float_ | [shake_rotation_duration](#shake_rotation_duration) | default: 0.0 |
 | _float_ | [shake_rotation_intensity](#shake_rotation_intensity) | default: 0.0 |
-| _float_ | [shake_zoom_duration](#shake_zoom_duration) | default: 0.0 |
-| _Vector3_ | [shake_zoom_intensity](#shake_zoom_intensity) | default: Vector3(0, 0) |
+| _float_ | [shake_fov_duration](#shake_fov_duration) | default: 0.0 |
+| _Vector3_ | [shake_fov_intensity](#shake_fov_intensity) | default: Vector3(0, 0, 0) |
 | _CamTarget3D_ | [target](#target) | - |
 
 #### Methods
@@ -56,7 +57,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 | _void_ | [seq_stop()](#seq_stop) |
 | _void_ | [shake_offset(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)](#shake_offset) |
 | _void_ | [shake_rotation(intensity : float, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)](#shake_rotation) |
-| _void_ | [shake_zoom(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)](#shake_zoom) |
+| _void_ | [shake_fov(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)](#shake_fov) |
 | _void_ | [start_sequence(backwards : bool = false)](#start_sequence) |
 | _void_ | [start_sequence_at(backwards : bool = false, index : int = 0)](#start_sequence_at) |
 | _void_ | [toggle_follow_prio()](#toggle_follow_prio) |
@@ -150,15 +151,15 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Emitted when the camera shake, using its rotation, has started. \
 > See [CineCam3D.shake_rotation]
 
-> * _signal_ shake_zoom_ended()\
+> * _signal_ shake_fov_ended()\
 \
-> Emitted when the camera shake, using its zoom, has ended. \
-> See [CineCam3D.shake_zoom]
+> Emitted when the camera shake, using its fov, has ended. \
+> See [CineCam3D.shake_fov]
 
-> * _signal_ shake_zoom_started()\
+> * _signal_ shake_fov_started()\
 \
-> Emitted when the camera shake, using its zoom, has started. \
-> See [CineCam3D.shake_zoom]
+> Emitted when the camera shake, using its fov, has started. \
+> See [CineCam3D.shake_fov]
 
 
 
@@ -279,19 +280,19 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Can be increased during a shake to increase its intensity.
  
 
-> * _float_ <a id="shake_zoom_duration">shake_zoom_duration<a/> \
-> [SET] _set_shake_zoom_duration(value) \
-> [GET] _get_shake_zoom_duration() \
+> * _float_ <a id="shake_fov_duration">shake_fov_duration<a/> \
+> [SET] _set_shake_fov_duration(value) \
+> [GET] _get_shake_fov_duration() \
 \
-> Getter / Setter for the shake zoom duration. \
+> Getter / Setter for the shake fov duration. \
 > Can be increased during a shake to increase its duration.
  
 
-> * _Vector3_ <a id="shake_zoom_intensity">shake_zoom_intensity<a/> \
-> [SET] _set_shake_zoom_intensity(value) \
-> [GET] _get_shake_zoom_intensity() \
+> * _Vector3_ <a id="shake_fov_intensity">shake_fov_intensity<a/> \
+> [SET] _set_shake_fov_intensity(value) \
+> [GET] _get_shake_fov_intensity() \
 \
-> Getter / Setter for the shake zoom intensity. \
+> Getter / Setter for the shake fov intensity. \
 > Can be increased during a shake to increase its intensity.
  
 
@@ -425,9 +426,9 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Takes a strength and a duration in seconds.
 
 
-> * _void_ <a id="shake_zoom">shake_zoom(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)</a>\
+> * _void_ <a id="shake_fov">shake_fov(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)</a>\
 \
-> Shakes the cam zoom. \
+> Shakes the cam fov. \
 > Takes a strength and a duration in seconds.
 
 
@@ -503,3 +504,13 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > * _void_ <a id="set_target">set_target(value : CamTarget3D)</a>\
 \
 > Setter for target.
+
+
+> * _CamTarget3D_ <a id="get_look_at_target">get_look_at_target()</a>\
+\
+> Getter for look_at_target.
+
+
+> * _void_ <a id="set_look_at_target">set_look_at_target(value : CamTarget3D)</a>\
+\
+> Setter for look_at_target.
