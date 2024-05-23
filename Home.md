@@ -12,3 +12,4 @@ These classes are useable from within Godot.
 | Class | Header file | Source file |
 | --- | --- | --- |
 | [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [cinecam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.h) | [cinecam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.cpp) |
+| [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [cinecam3d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam3d.h) | [cinecam3d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam3d.cpp) |
