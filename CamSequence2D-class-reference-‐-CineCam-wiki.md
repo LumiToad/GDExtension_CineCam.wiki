@@ -1,4 +1,4 @@
-### H_CamSequence2D
+### CamSequence2D
 > Inherits: Node2D < CanvasItem < Node < Object
 
 #### Description
