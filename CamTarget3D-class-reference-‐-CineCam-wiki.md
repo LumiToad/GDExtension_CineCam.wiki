@@ -1,4 +1,4 @@
-### H_CamTarget3D
+### CamTarget3D
 > Inherits: Node3D < Node < Object
 
 #### Description
