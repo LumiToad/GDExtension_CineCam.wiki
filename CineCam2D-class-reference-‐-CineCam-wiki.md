@@ -118,7 +118,7 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 
 > * _signal_ sequence_started()\
 \
-> Emitted when a sequence of blends, using [CamSequence2D] was started. See:
+> Emitted when a sequence of blends, using [CamSequence2D] was started. See: \
 > ' [CineCam2D.start_sequence] \
 > ' [CineCam2D.start_sequence_at] \
 > ' [CineCam2D.seq_blend_to] \
