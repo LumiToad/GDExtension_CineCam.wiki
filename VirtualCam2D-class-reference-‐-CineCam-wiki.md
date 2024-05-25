@@ -1,4 +1,4 @@
-### H_VirtualCam2D
+### VirtualCam2D
 > Inherits: Node2D < CanvasItem < Node < Object
 
 #### Description
