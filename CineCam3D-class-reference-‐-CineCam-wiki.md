@@ -120,11 +120,11 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > * _signal_ sequence_started()\
 \
 > Emitted when a sequence of blends, using [CamSequence3D] was started. See:
-> - [CineCam3D.start_sequence]
-> - [CineCam3D.start_sequence_at]
-> - [CineCam3D.seq_blend_to]
-> - [CineCam3D.seq_blend_prev]
-> - [CineCam3D.seq_blend_prev]
+> ' [CineCam3D.start_sequence]
+> ' [CineCam3D.start_sequence_at]
+> ' [CineCam3D.seq_blend_to]
+> ' [CineCam3D.seq_blend_prev]
+> ' [CineCam3D.seq_blend_prev]
 
 > * _signal_ sequence_stopped()\
 \
