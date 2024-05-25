@@ -1,4 +1,4 @@
-### H_BlendData2D
+### BlendData2D
 > Inherits: Resource < RefCounted < Object
 
 #### Description
