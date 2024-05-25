@@ -1,5 +1,5 @@
 ### CineCam3D
-> Inherits: Camera3D < Node3D < CanvasItem < Node < Object
+> Inherits: Camera3D < Node3D < Node < Object
 
 #### Description
 
