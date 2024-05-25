@@ -1,4 +1,4 @@
-### H_VirtualCam3D
+### VirtualCam3D
 > Inherits: Node3D < Node < Object
 
 #### Description
