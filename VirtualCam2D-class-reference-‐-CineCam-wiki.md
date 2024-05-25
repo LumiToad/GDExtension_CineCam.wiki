@@ -64,8 +64,8 @@ Using [method H_CineCam2D.apply_vcam2d_data], you can copy the data to your curr
 > A [H_CineCam2D] will always know the virtual camera with the highest priority. \
 > See [enum H_CineCam2D.FollowMode] for this. \
 > The [H_CineCam2D] will register the priority, either when: \
-> - [H_VirtualCam2D] nodes are changed (instanced for example) in the scene tree. \
-> - If their priority changes. \
+> ' [H_VirtualCam2D] nodes are changed (instanced for example) in the scene tree. \
+> ' If their priority changes. \
 > This also happens, when loading the scene! \
 > If two or more virtual cameras have the same priority, a [H_CineCam2D] will register the latest registered as the new "highest priority virtual camera".
  
