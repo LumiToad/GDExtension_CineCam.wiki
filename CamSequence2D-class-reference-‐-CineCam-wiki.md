@@ -30,7 +30,7 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 | _void_ | [set_current_idx(value : int)](#set_current_idx) |
 
 #### Signals
-> * _signal_ index_changed(vcam2d : Object, index : int)()\
+> * _signal_ index_changed(vcam2d : Object, index : int)\
 \
 > Will be emitted, when the index of the currently selected virtual camera has changed. \
 > Returns [H_VirtualCam2D] and the current index
