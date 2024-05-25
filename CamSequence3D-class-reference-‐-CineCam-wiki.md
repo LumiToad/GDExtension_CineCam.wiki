@@ -24,13 +24,13 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 | Return | Method | 
 | :-- | :-- |
 | _VirtualCam3D_ | [current_vcam()](#current_vcam) |
-| _Array[VirtualCam3D]_ | [get_vcam3D_array()](#get_vcam3D_array) |
-| _VirtualCam3D_ | [vcam3D_at(index: int)](#vcam3D_at) |
+| _Array[VirtualCam3D]_ | [get_vcam3d_array()](#get_vcam3d_array) |
+| _VirtualCam3D_ | [vcam3d_at(index: int)](#vcam3d_at) |
 | _int_ | [get_current_idx()](#get_current_idx) |
 | _void_ | [set_current_idx(value : int)](#set_current_idx) |
 
 #### Signals
-> * _signal_ index_changed(vcam3D : Object, index : int)\
+> * _signal_ index_changed(vcam3d : Object, index : int)\
 \
 > Will be emitted, when the index of the currently selected virtual camera has changed. \
 > Returns [H_VirtualCam3D] and the current index
@@ -57,7 +57,7 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 > That means, that if the sequence is running, the target for the currently running blend is returned.
 
 
-> * _Array[VirtualCam3D]_ <a id="get_vcam3D_array">get_vcam3D_array()</a>\
+> * _Array[VirtualCam3D]_ <a id="get_vcam3d_array">get_vcam3d_array()</a>\
 \
 > Returns all [H_VirtualCam3D] that are registred to this node. \
 > This is basically the [H_VirtualCam3D] children of this node. \
@@ -65,7 +65,7 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 > You can use this method after such a change to get the new array.
 
 
-> * _VirtualCam3D_ <a id="vcam3D_at">vcam3D_at(index: int)</a>\
+> * _VirtualCam3D_ <a id="vcam3D_at">vcam3d_at(index: int)</a>\
 \
 > Returns the [H_VirtualCam3D] at given index of the internal array.
 
