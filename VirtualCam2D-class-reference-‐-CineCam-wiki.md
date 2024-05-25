@@ -70,7 +70,7 @@ Using [method H_CineCam2D.apply_vcam2d_data], you can copy the data to your curr
 > If two or more virtual cameras have the same priority, a [H_CineCam2D] will register the latest registered as the new "highest priority virtual camera".
  
 
-> * _H_BlendData2D_ <a id="blend_data">blend_data<a/> \
+> * _BlendData2D_ <a id="blend_data">blend_data<a/> \
 > [SET] _set_blend_data(value) \
 > [GET] _get_blend_data() \
 \
