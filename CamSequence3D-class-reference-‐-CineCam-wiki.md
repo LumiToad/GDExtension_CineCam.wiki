@@ -1,4 +1,4 @@
-### H_CamSequence3D
+### CamSequence3D
 > Inherits: Node3D < Node < Object
 
 #### Description
