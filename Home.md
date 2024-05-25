@@ -13,3 +13,7 @@ These classes are useable from within Godot.
 | --- | --- | --- |
 | [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [cinecam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.h) | [cinecam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam2d.cpp) |
 | [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [cinecam3d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam3d.h) | [cinecam3d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/cinecam3d.cpp) |
+
+| [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [virtual_cam2d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/virtual_cam2d.h) | [virtual_cam2d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/virtual_cam2d.cpp) |
+
+| [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) | [virtual_cam3d.h](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/virtual_cam3d.h) | [virtual_cam3d.cpp](https://github.com/LumiToad/GDExtension_CineCam/blob/main/extension_src/virtual_cam3d.cpp) |
