@@ -1,5 +1,5 @@
 ### CamSequence3D
-> Inherits: < [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3D.html) < [Node] (https://docs.godotengine.org/en/stable/classes/class_node.html) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
+> Inherits: < [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3D.html) < [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
 
 #### Description
 
