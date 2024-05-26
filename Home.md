@@ -3,9 +3,16 @@ Welcome to the wiki for the [GDExtension](https://docs.godotengine.org/en/stable
 Developed for Godot Engine 4.2.2.<br />
 Available for Windows and Linux/Unix - 32/64 bit
 
+## Guides
+* Getting Started in 2D
+* Getting Started in 3D
+
 ## Features
-* [CineCam2D](#)
-* [CineCam3D](#)
+* [Camera blending by priority](#)
+* [Manual camera blending](#)
+* [Blend from virtual camera to virtual camera](#)
+* [Following a target](#)
+* [Setup virtual camera data for later use](#)
 
 ## Public Classes
 These classes are useable from within Godot.
