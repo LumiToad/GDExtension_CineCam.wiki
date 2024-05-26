@@ -52,16 +52,16 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 
 #### Enumerations
 
-> * _enum_ BlendByType: \
+> * _enum_ <a id="BlendByType">BlendByType</a>: \
 > \
 > Controls how the [member H_BlendData2D.blend_by_value] is being used. \
 > You can retrieve the full duration of the blend with [method H_CineCam2D.full_blend_duration]. \
 > \
 \
-> ' DURATION = 0, \
+> ' <a id="DURATION">DURATION</a> = 0, \
 > The value will be used as time in seconds. \
 \
-> ' SPEED = 1 \
+> ' <a id="SPEED">SPEED</a> = 1 \
 > The value will be a relative speed value. \
 > The time in seconds will be calculated. 
 
