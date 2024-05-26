@@ -189,13 +189,13 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 > Setter for blend_rotation.
 
 
-> * _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ <a id="get_callable">get_callable()</a>\
-\
+> * _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ <a id="get_callable">get_callable()</a> \
+ \
 > Getter for [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html).
 
 
 > * _void_ <a id="set_callable">set_callable(callable : Callable)</a>\
-\ 
+\
 > Setter for [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html).
 
 
@@ -219,7 +219,7 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 > Setter for trans.
 
 
-> * _bool_ <a id="get_callable">get_callable()</a>\
+> * _bool_ <a id="get_callable_on_start">get_callable_on_start()</a>\
 \
 > Getter for on_start.
 
