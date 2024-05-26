@@ -41,7 +41,7 @@ Using [CineCam2D.apply_vcam2d_data](https://github.com/LumiToad/GDExtension_Cine
 #### Signals
 > * _signal_ priority_changed(vcam2d: Object, priority: int)\
 \
-> Emitted, when the [VirtualCam2D.priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki/#priority) has changed
+> Emitted, when the [VirtualCam2D.priority](#priority) has changed
 
 
 
