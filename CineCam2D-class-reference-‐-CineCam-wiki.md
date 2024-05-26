@@ -19,7 +19,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 | _[BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki)_ | [blend_data](#blend_data) | - |
 | _bool_ | [blend_pause](#blend_pause) | default: false |
 | _[CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki)_ | [current_sequence](#current_sequence) | - |
-| _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ | [follow_mode](#follow_mode) | default: 0 |
+| _[FollowMode](#FollowMode)_ | [follow_mode](#follow_mode) | default: 0 |
 | _bool_ | [follow_prio_pause](#follow_prio_pause) | default: false |
 | _bool_ | [follow_target_pause](#follow_target_pause) | default: false |
 | _bool_ | [sequence_pause](#sequence_pause) | default: false |
@@ -63,7 +63,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 | _void_ | [toggle_follow_target()](#toggle_follow_target) |
 | _[CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki)_ | [get_current_sequence()](#get_current_sequence) |
 | _void_ | [set_current_sequence(value : CamSequence2D)](#set_current_sequence) |
-| _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ | [get_follow_mode()](#get_follow_mode) |
+| _[FollowMode](#FollowMode)_ | [get_follow_mode()](#get_follow_mode) |
 | _void_ | [set_follow_mode(value : FollowMode)](#set_follow_mode) |
 | _bool_ | [is_follow_prio_paused()](#is_follow_prio_paused) |
 | _void_ | [set_follow_prio_paused(value : bool)](#set_follow_prio_paused) |
@@ -76,22 +76,22 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > * _signal_ blend_completed()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> Will not be emitted for [CineCam2D.FollowMode](#FollowMode) [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 > * _signal_ blend_paused()\
 \
 > Emitted when a blend is paused. \
-> Will not be emitted for [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> Will not be emitted for [CineCam2D.FollowMode](#FollowMode) [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 > * _signal_ blend_resumed()\
 \
 > Emitted when a blend is resumed. \
-> Will not be emitted for [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> Will not be emitted for [CineCam2D.FollowMode](#FollowMode) [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 > * _signal_ blend_started()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> Will not be emitted for [CineCam2D.FollowMode](#FollowMode) [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 > * _signal_ prioritized_vcam2D_changed(vcam2D: Object, priority: int)\
 \
@@ -109,56 +109,56 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > * _signal_ sequence_paused()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) was paused. \
-> See [CineCam2D.seq_pause](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_pause)
+> See [CineCam2D.seq_pause](#seq_pause)
 
 > * _signal_ sequence_resumed()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) was resumed. \
-> See [CineCam2D.seq_resume](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_resume)
+> See [CineCam2D.seq_resume](#seq_resume)
 
 > * _signal_ sequence_started()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) was started. See: \
-> ' [CineCam2D.start_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#start_sequence) \
-> ' [CineCam2D.start_sequence_at](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#start_sequence_at) \
-> ' [CineCam2D.seq_blend_to](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_blend_to) \
-> ' [CineCam2D.seq_blend_prev](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_blend_prev) \
-> ' [CineCam2D.seq_blend_next](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_blend_next)
+> ' [CineCam2D.start_sequence](#start_sequence) \
+> ' [CineCam2D.start_sequence_at](#start_sequence_at) \
+> ' [CineCam2D.seq_blend_to](#seq_blend_to) \
+> ' [CineCam2D.seq_blend_prev](#seq_blend_prev) \
+> ' [CineCam2D.seq_blend_next](#seq_blend_next)
 
 > * _signal_ sequence_stopped()\
 \
 > Emitted when a sequence of blends, using [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) was stopped. \
-> See [CineCam2D.seq_stop](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#seq_stop)
+> See [CineCam2D.seq_stop](#seq_stop)
 
 > * _signal_ shake_offset_ended()\
 \
 > Emitted when the camera shake, using its offset, has ended. \
-> See [CineCam2D.shake_offset](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_offset)
+> See [CineCam2D.shake_offset](#shake_offset)
 
 > * _signal_ shake_offset_started()\
 \
 > Emitted when the camera shake, using its offset, is started. \
-> See [CineCam2D.shake_offset](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_offset)
+> See [CineCam2D.shake_offset](#shake_offset)
 
 > * _signal_ shake_rotation_ended()\
 \
 > Emitted when the camera shake, using its rotation, has ended. \
-> See [CineCam2D.shake_rotation](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_rotation)
+> See [CineCam2D.shake_rotation](#shake_rotation)
 
 > * _signal_ shake_rotation_started()\
 \
 > Emitted when the camera shake, using its rotation, has started. \
-> See [CineCam2D.shake_rotation](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_rotation)
+> See [CineCam2D.shake_rotation](#shake_rotation)
 
 > * _signal_ shake_zoom_ended()\
 \
 > Emitted when the camera shake, using its zoom, has ended. \
-> See [CineCam2D.shake_zoom](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_zoom)
+> See [CineCam2D.shake_zoom](#shake_zoom)
 
 > * _signal_ shake_zoom_started()\
 \
 > Emitted when the camera shake, using its zoom, has started. \
-> See [CineCam2D.shake_zoom](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#shake_zoom)
+> See [CineCam2D.shake_zoom](#shake_zoom)
 
 
 
@@ -166,9 +166,9 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 
 > * _enum_  <a id="FollowMode">FollowMode</a>: \
 > \
-> Setings for [CineCam2D.follow_mode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#follow_mode). \
+> Setings for [CineCam2D.follow_mode](#follow_mode). \
 > PRIO refers to the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) with the highest priority in the [SceneTree] only! \
-> TARGET is for [CamTarget2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget2D-class-reference-%E2%80%90-CineCam-wiki) if it is set in [CineCam2D.target](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#target)! \
+> TARGET is for [CamTarget2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget2D-class-reference-%E2%80%90-CineCam-wiki) if it is set in [CineCam2D.target](#target)! \
 > \
 \
 > ' <a id="OFF">OFF</a> = 0, \
@@ -182,7 +182,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 \
 > ' <a id="PRIO_BLEND">PRIO_BLEND</a> = 3, \
 > Will blend towards it once, using the data from [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data). \
-> If none are given, [CineCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#blend_data) will be used. \
+> If none are given, [CineCam2D.blend_data](#blend_data) will be used. \
 \
 > ' <a id="TARGET">TARGET</a> = 4, \
 > Will constantly follow the target. \
@@ -207,7 +207,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > [GET] _is_blend_paused() \
 \
 > Getter / Setter for pausing the tween that is used for camera blends. \
-> See [CineCam2D.pause_blend](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#pause_blend).
+> See [CineCam2D.pause_blend](#pause_blend).
  
 
 > * _[CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="current_sequence">current_sequence<a/> \
@@ -217,12 +217,12 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > Getter / Setter for the current [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki).
  
 
-> * _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ <a id="follow_mode">follow_mode<a/> \
+> * _[FollowMode](#FollowMode)_ <a id="follow_mode">follow_mode<a/> \
 > [SET] set_follow_mode(value) \
 > [GET] get_follow_mode() \
 \
 > Getter / Setter for the current follow mode property. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)
+> See [CineCam2D.FollowMode](#FollowMode)
  
 
 > * _bool_ <a id="follow_prio_pause">follow_prio_pause<a/> \
@@ -236,7 +236,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > [GET] is_follow_target_paused() \
 \
 > Getter / Setter for pausing the follow target feature. \
-> See [CineCam2D.TARGET](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET), [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND) and [CineCam2D.pause_follow_target](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#pause_follow_target).
+> See [CineCam2D.TARGET](#TARGET), [CineCam2D.TARGET_BLEND](#TARGET_BLEND) and [CineCam2D.pause_follow_target](#pause_follow_target).
  
 
 > * _bool_ <a id="sequence_pause">sequence_pause<a/> \
@@ -244,7 +244,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > [GET] _is_seq_paused() \
 \
 > Getter / Setter for pausing the camera sequence feature. \
-> See [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) and [CineCam2D.start_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#start_sequence).
+> See [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki) and [CineCam2D.start_sequence](#start_sequence).
  
 
 > * _float_ <a id="shake_offset_duration">shake_offset_duration<a/> \
@@ -314,7 +314,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > * _void_ <a id="blend_to">blend_to(vcam2D : VirtualCam2D, blend_data : BlendData2D)</a>\
 \
 > Blends towards the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki). \
-> You can use [CineCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#blend_data), [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data) or data from any other source.
+> You can use [CineCam2D.blend_data](#blend_data), [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data) or data from any other source.
 
 
 > * _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
@@ -334,25 +334,25 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 
 > * _void_ <a id="init_default_blend_data">init_default_blend_data()</a>\
 \
-> Sets [CineCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#blend_data) to the default data.
+> Sets [CineCam2D.blend_data](#blend_data) to the default data.
 
 
 > * _void_ <a id="pause_blend">pause_blend()</a>\
 \
 > This will pause the currently running blend. \
-> Will only affect [CineCam2D.blend_to](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#blend_to), [CineCam2D.PRIO_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#PRIO_BLEND) or anything from [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki).
+> Will only affect [CineCam2D.blend_to](#blend_to), [CineCam2D.PRIO_BLEND](#PRIO_BLEND) or anything from [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki).
  
 
 > * _void_ <a id="pause_follow_prio">pause_follow_prio()</a>\
 \
 > This will pause the follow priority feature. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.PRIO](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#PRIO).
+> See [CineCam2D.FollowMode](#FollowMode) [CineCam2D.PRIO](#PRIO).
  
 
 > * _void_ <a id="pause_follow_target">pause_follow_target()</a>\
 \
 > This will pause the follow target and target blend feature. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam2D.TARGET](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET) and [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> See [CineCam2D.FollowMode](#FollowMode) [CineCam2D.TARGET](#TARGET) and [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
  
 
 > * _void_ <a id="prioritized_vcam">prioritized_vcam()</a>\
@@ -368,34 +368,34 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > * _void_ <a id="resume_blend">resume_blend()</a>\
 \
 > Resumes the currently running blend, regardless of the current state. \
-> Will only affect [CineCam2D.blend_to](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#blend_to), [CineCam2D.PRIO_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#PRIO_BLEND) or anything from [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki).
+> Will only affect [CineCam2D.blend_to](#blend_to), [CineCam2D.PRIO_BLEND](#PRIO_BLEND) or anything from [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki).
  
 
 > * _void_ <a id="resume_follow_prio">resume_follow_prio()</a>\
 \
 > Resumes the currently running priority blend, regardless of the current state. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode), [CineCam2D.PRIO](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#PRIO).
+> See [CineCam2D.FollowMode](#FollowMode), [CineCam2D.PRIO](#PRIO).
 
 
 > * _void_ <a id="resume_follow_target">resume_follow_target()</a>\
 \
 > Resumes the currently running target follow, regardless of the current state. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode), [CineCam2D.TARGET](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET) and [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> See [CineCam2D.FollowMode](#FollowMode), [CineCam2D.TARGET](#TARGET) and [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 
 > * _void_ <a id="seq_blend_next">seq_blend_next()</a>\
 \
-> Blends to the next [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#current_sequence).
+> Blends to the next [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence](#current_sequence).
 
 
 > * _void_ <a id="seq_blend_prev">seq_blend_prev()</a>\
 \
-> Blends to the previous [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#current_sequence).
+> Blends to the previous [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence](#current_sequence).
 
 
 > * _void_ <a id="seq_blend_to">seq_blend_to(idx: int)</a>\
 \
-> Blends to the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) at the given index, in the current [CineCam2D.current_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#current_sequence).
+> Blends to the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) at the given index, in the current [CineCam2D.current_sequence](#current_sequence).
 
 
 > * _void_ <a id="seq_pause">seq_pause()</a>\
@@ -433,26 +433,26 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 
 > * _void_ <a id="start_sequence">start_sequence(backwards : bool = false)</a>\
 \
-> Starts the sequence in [CineCam2D.current_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#current_sequence). \
+> Starts the sequence in [CineCam2D.current_sequence](#current_sequence). \
 > You can set the optional bool to true, to play the sequence in reverse.
 
 
 > * _void_ <a id="start_sequence_at">start_sequence_at(backwards : bool = false, index : int = 0)</a>\
 \
-> Starts the sequence in [CineCam2D.current_sequence](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#current_sequence) at the given index. \
+> Starts the sequence in [CineCam2D.current_sequence](#current_sequence) at the given index. \
 > You can set the optional bool to true, to play the sequence in reverse.
 
 
 > * _void_ <a id="toggle_follow_prio">toggle_follow_prio()</a>\
 \
 > Toggles the currently running priority blend, considering its current state. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode), [CineCam2D.PRIO](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#PRIO).
+> See [CineCam2D.FollowMode](#FollowMode), [CineCam2D.PRIO](#PRIO).
 
 
 > * _void_ <a id="toggle_follow_target">toggle_follow_target()</a>\
 \
 > Toggles the currently running target follow,  considering its current state. \
-> See [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode), [CineCam2D.TARGET](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET) and [CineCam2D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
+> See [CineCam2D.FollowMode](#FollowMode), [CineCam2D.TARGET](#TARGET) and [CineCam2D.TARGET_BLEND](#TARGET_BLEND).
 
 
 > * _[CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="get_current_sequence">get_current_sequence()</a>\
@@ -465,7 +465,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > Setter for current_sequence.
 
 
-> * _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ <a id="get_follow_mode">get_follow_mode()</a>\
+> * _[FollowMode](#FollowMode)_ <a id="get_follow_mode">get_follow_mode()</a>\
 \
 > Getter for follow_mode.
 
