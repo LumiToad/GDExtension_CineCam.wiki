@@ -199,7 +199,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > [GET] _get_blend_data() \
 \
 > The default blending data for this CineCam2D. \
-> Only used as default value for blending to [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) and only if it has no [BlendData2D] set.
+> Only used as default value for blending to [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) and only if it has no [BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki) set.
  
 
 > * _bool_ <a id="blend_pause">blend_pause<a/> \
@@ -313,7 +313,7 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 
 > * _void_ <a id="blend_to">blend_to(vcam2D : VirtualCam2D, blend_data : BlendData2D)</a>\
 \
-> Blends towards the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData2D]. \
+> Blends towards the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki). \
 > You can use [CineCam2D.blend_data], [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data) or data from any other source.
 
 
@@ -327,8 +327,8 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 > * _float_ <a id="full_blend_duration">full_blend_duration()</a>\
 \
 > Returns the full duration of the current blend. \
-> This is either [BlendData2D.blend_by_value] if [BlendData2D.blend_by] is set to [BlendData2D.DURATION] \
-> or a calculated duration, if set to [BlendData2D.SPEED]. \
+> This is either [BlendData2D.blend_by_value](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#blend_by_value) if [BlendData2D.blend_by](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#blend_by) is set to [BlendData2D.DURATION](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#DURATION) \
+> or a calculated duration, if set to [BlendData2D.SPEED](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#SPEED). \
 > Will return -1 if the blend has not started yet.
 
 
