@@ -4,8 +4,8 @@ Developed for Godot Engine 4.2.2.<br />
 Available for Windows and Linux/Unix - 32/64 bit
 
 ## Guides
-* Getting Started in 2D
-* Getting Started in 3D
+* [Getting Started in 2D](#)
+* [Getting Started in 3D](#)
 
 ## Features
 * [Camera blending by priority](#)
