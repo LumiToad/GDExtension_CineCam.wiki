@@ -13,7 +13,7 @@ Otherwise the game will crash! \
 You can setup blends, a camera priority and an ID to find a virtual camera node. \
 See [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) for all the things, that you can do with a [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/) node! \
 \
-They also contain all the properties of a [Camera3D] as dummy values without any use. \
+They also contain all the properties of a [Camera3D](https://docs.godotengine.org/en/stable/classes/class_camera3d.html) as dummy values without any use. \
 Using [CineCam3D.apply_vcam3d_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#apply_vcam3d_data), you can copy the data to your currently runing [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki). 
  
 #### Links
