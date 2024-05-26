@@ -77,22 +77,22 @@ Features include camera shaking, camera blending to [VirtualCam3D](https://githu
 > * _signal_ blend_completed()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [CineCam3D.FollowMode] [CineCam3D.TARGET_BLEND]
+> Will not be emitted for [CineCam3D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam3D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
 
 > * _signal_ blend_paused()\
 \
 > Emitted when a blend is paused. \
-> Will not be emitted for [CineCam3D.FollowMode] [CineCam3D.TARGET_BLEND]
+> Will not be emitted for [CineCam3D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam3D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
 
 > * _signal_ blend_resumed()\
 \
 > Emitted when a blend is resumed. \
-> Will not be emitted for [CineCam3D.FollowMode] [CineCam3D.TARGET_BLEND]
+> Will not be emitted for [CineCam3D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam3D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
 
 > * _signal_ blend_started()\
 \
 > Emitted when a blend is completed. \
-> Will not be emitted for [CineCam3D.FollowMode] [CineCam3D.TARGET_BLEND].
+> Will not be emitted for [CineCam3D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) [CineCam3D.TARGET_BLEND](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#TARGET_BLEND).
 
 > * _signal_ prioritized_vcam3D_changed(vcam3D: Object, priority: int)\
 \
