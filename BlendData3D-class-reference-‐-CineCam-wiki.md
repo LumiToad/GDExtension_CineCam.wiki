@@ -15,11 +15,11 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 
 | Type | Property | Hint | 
 | :-- | :-- | :-- | 
-| _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ | [blend_by](#blend_by) | - |
+| _[BlendByType](#BlendByType)_ | [blend_by](#blend_by) | - |
 | _float_ | [blend_by_value](#blend_by_value) | - |
 | _String_ | [blend_name](#blend_name) | - |
 | _bool_ | [blend_rotation](#blend_rotation) | - |
-| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#callable) | - |
+| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [callable](#callable) | - |
 | _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [ease](#ease) | - |
 | _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [trans](#trans) | - |
 | _bool_ | [on_start](#on_start) | - |
@@ -29,7 +29,7 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 
 | Return | | 
 | :-- | :-- |
-| _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ | [get_blend_by()](#get_blend_by) |
+| _[BlendByType](#BlendByType)_ | [get_blend_by()](#get_blend_by) |
 | _void_ | [set_blend_by(blend_by : BlendByType)](#set_blend_by) |
 | _float_ | [get_blend_by_value()](#get_blend_by_value) |
 | _void_ | [set_blend_by_value(value : float)](#set_blend_by_value) |
@@ -37,8 +37,8 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 | _void_ | [set_blend_name(name : String)](#set_blend_name) |
 | _bool_ | [is_blend_rotation()](#is_blend_rotation) |
 | _void_ | [set_blend_rotation(value : bool)](#set_blend_rotation) |
-| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [get_callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#get_callable) |
-| _void_ | [set_callable(callable : Callable)](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#set_callable) |
+| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [get_callable](#get_callable) |
+| _void_ | [set_callable(callable : Callable)](#set_callable) |
 | _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [get_ease()](#get_ease) |
 | _void_ | [set_ease(ease : Tween.EaseType)](#set_ease) |
 | _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [get_trans()](#get_trans) |
@@ -53,7 +53,7 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 
 > * _enum_ <a id="BlendByType">BlendByType</a>: \
 > \
-> Controls how the [BlendData3D.blend_by_value](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#blend_by_value) is being used. \
+> Controls how the [BlendData3D.blend_by_value](#blend_by_value) is being used. \
 > You can retrieve the full duration of the blend with [CineCam3D.full_blend_duration](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#full_blend_duration). \
 > \
 \
@@ -68,12 +68,12 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 
 #### Property Description
 
-> * _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ <a id="blend_by">blend_by<a/> \
+> * _[BlendByType](#BlendByType)_ <a id="blend_by">blend_by<a/> \
 > [SET] set_blend_by(value) \
 > [GET] get_blend_by() \
 \
 > Getter / Setter for the current blend_by property. \
-> See [BlendData3D.BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)
+> See [BlendData3D.BlendByType](#BlendByType)
  
 
 > * _float_ <a id="blend_by_value">blend_by_value<a/> \
@@ -81,9 +81,9 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_blend_by_value() \
 \
 > Getter / Setter for the blend by value. \
-> This if [BlendData3D.blend_by](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#blend_by) is set to [BlendData3D.DURATION](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#DURATION), this will be used as seconds. \
-> If set to [BlendData3D.SPEED](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#SPEED), it will be used as a relative speed value. \
-> See [BlendData3D.BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType) for more information. \
+> This if [BlendData3D.blend_by](#blend_by) is set to [BlendData3D.DURATION](#DURATION), this will be used as seconds. \
+> If set to [BlendData3D.SPEED](#SPEED), it will be used as a relative speed value. \
+> See [BlendData3D.BlendByType](#BlendByType) for more information. \
 > In both cases, these values will be used by an internal tween, so there is no need to delta time them.
  
 
@@ -111,7 +111,7 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 > Getter / Setter for the optional [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html). \
 > You can add a [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) to the blend data, which will be called by the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/), \
 > either on the start of the blend of when its complete. \
-> See [BlendData3D.on_start](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#on_start) / [BlendData3D.on_complete](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#on_complete) for this.
+> See [BlendData3D.on_start](#on_start) / [BlendData3D.on_complete](#on_complete) for this.
  
 
 > * _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="ease">ease<a/> \
@@ -135,7 +135,7 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_callable_on_start() \
 \
 > Getter / Setter for the on start property. \
-> If this is set to true, [BlendData3D.callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#callable) will be called on the start of the blend.
+> If this is set to true, [BlendData3D.callable](#callable) will be called on the start of the blend.
  
 
 > * _bool_ <a id="on_complete">on_complete<a/> \
@@ -143,14 +143,14 @@ Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_callable_on_complete() \
 \
 > Getter / Setter for the on complete property. \
-> If this is set to true, [BlendData3D.callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#callable) will be called when the blend is complete.
+> If this is set to true, [BlendData3D.callable](#callable) will be called when the blend is complete.
  
 
 
 
 #### Descriptions
 
-> * _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ <a id="get_blend_by">get_blend_by()</a>\
+> * _[BlendByType](#BlendByType)_ <a id="get_blend_by">get_blend_by()</a>\
 \
 > Getter for blend_by.
 
