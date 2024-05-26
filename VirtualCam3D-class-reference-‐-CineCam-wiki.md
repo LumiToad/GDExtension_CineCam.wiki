@@ -1,20 +1,20 @@
 ### VirtualCam3D
-> Inherits: Node3D < Node < Object
+> Inherits: < [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3d.html) < [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
 
 #### Description
 
-This help document refers to [VirtualCam3D] class! \
-Virtual camera for the [H_CineCam3D]. \
-Imagine these nodes as dummy cameras for the [H_CineCam3D]. \
+This help document refers to [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/) class! \
+Virtual camera for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki). \
+Imagine these nodes as dummy cameras for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki). \
 \
-These dummy cameras will automatically register to the first found [H_CineCam3D]. \
-Be careful! At least one virtual camera has to be above a [H_CineCam3D] in the hierarchy! \
+These dummy cameras will automatically register to the first found [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki). \
+Be careful! At least one virtual camera has to be above a [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) in the hierarchy! \
 Otherwise the game will crash! \
 You can setup blends, a camera priority and an ID to find a virtual camera node. \
-See [H_CineCam3D] for all the things, that you can do with a [H_VirtualCam3D] node! \
+See [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) for all the things, that you can do with a [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/) node! \
 \
 They also contain all the properties of a [Camera3D] as dummy values without any use. \
-Using [method H_CineCam3D.apply_vcam3d_data], you can copy the data to your currently runing [H_CineCam3D]. 
+Using [CineCam3D.apply_vcam3d_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#apply_vcam3d_data), you can copy the data to your currently runing [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki). 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
@@ -27,11 +27,11 @@ Using [method H_CineCam3D.apply_vcam3d_data], you can copy the data to your curr
 | :-- | :-- | :-- | 
 | _String_ | [vcam_id](#vcam_id) | - |
 | _int_ | [priority](#priority) | default: 0 |
-| _BlendData3D_ | [blend_data](#blend_data) | - |
+| _[BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki)_ | [blend_data](#blend_data) | - |
 
 #### Methods
 
-| Return | Method | 
+| Return | | 
 | :-- | :-- |
 | _String_ | [get_vcam_id()](#get_vcam_id) |
 | _void_ | [set_vcam_id(value : String)](#set_vcam_id) |
@@ -41,7 +41,7 @@ Using [method H_CineCam3D.apply_vcam3d_data], you can copy the data to your curr
 #### Signals
 > * _signal_ priority_changed(vcam3d: Object, priority: int)\
 \
-> Emitted, when the [member H_VirtualCam3D.priority] has changed
+> Emitted, when the [VirtualCam3D.priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/#priority) has changed
 
 
 
@@ -53,35 +53,35 @@ Using [method H_CineCam3D.apply_vcam3d_data], you can copy the data to your curr
 > [GET] get_vcam_id() \
 \
 > Getter / Setter for the vcam_id property. \
-> This [String] is just a name, which you can search, using [method H_CineCam3D.find_vcam_by_id].
+> This [String] is just a name, which you can search, using [CineCam3D.find_vcam_by_id](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#find_vcam_by_id).
  
 
-> * _int=0_ <a id="priority">priority<a/> \
+> * _int_ <a id="priority">priority<a/> \
 > [SET] set_priority(value) \
 > [GET] get_priority() \
 \
 > Getter / Setter for the priority of this virtual camera. \
-> A [H_CineCam3D] will always know the virtual camera with the highest priority. \
-> See [enum H_CineCam3D.FollowMode] for this. \
-> The [H_CineCam3D] will register the priority, either when: \
-> ' [H_VirtualCam3D] nodes are changed (instanced for example) in the scene tree. \
+> A [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) will always know the virtual camera with the highest priority. \
+> See [CineCam3D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) for this. \
+> The [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) will register the priority, either when: \
+> ' [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/) nodes are changed (instanced for example) in the scene tree. \
 > ' If their priority changes. \
 > This also happens, when loading the scene! \
-> If two or more virtual cameras have the same priority, a [H_CineCam3D] will register the latest registered as the new "highest priority virtual camera".
+> If two or more virtual cameras have the same priority, a [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) will register the latest registered as the new "highest priority virtual camera".
  
 
-> * _BlendData3D_ <a id="blend_data">blend_data<a/> \
+> * _[BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="blend_data">blend_data<a/> \
 > [SET] _set_blend_data(value) \
 > [GET] _get_blend_data() \
 \
 > The default blending data for this virtual camera. \
-> Will be used, when a [H_CineCam3D] blends to this virtual camera. \
-> If this is empty, [member H_CineCam3D.blend_data] will be used as a default blend.
+> Will be used, when a [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki) blends to this virtual camera. \
+> If this is empty, [CineCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data) will be used as a default blend.
  
 
 
 
-#### Method Descriptions
+#### Descriptions
 
 > * _String_ <a id="get_vcam_id">get_vcam_id()</a>\
 \
