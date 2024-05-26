@@ -1,11 +1,11 @@
 ### CineCam3D
-> Inherits: Camera3D < Node3D < Node < Object
+> Inherits: [Camera3D](https://docs.godotengine.org/en/stable/classes/class_camera3d.html) < [Node3D](https://docs.godotengine.org/en/stable/classes/class_node3d.html) < [Node](https://docs.godotengine.org/en/stable/classes/class_node.html) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
 
 #### Description
 
-This help document refers to [CineCam3D] class! \
-Main Camera for the [CineCam3D]. \
-Features include camera shaking, camera blending to [VirtualCam3D], targeting [CamTarget3D] and more. 
+This help document refers to [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/) class! \
+Main Camera for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/). \
+Features include camera shaking, camera blending to [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki), targeting [CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki) and more. 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
@@ -16,13 +16,13 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 | Type | Property | Hint | 
 | :-- | :-- | :-- | 
-| _BlendData3D_ | [blend_data](#blend_data) | - |
+| _[BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki)_ | [blend_data](#blend_data) | - |
 | _bool_ | [blend_pause](#blend_pause) | default: false |
-| _CamSequence3D_ | [current_sequence](#current_sequence) | - |
-| _FollowMode_ | [follow_mode](#follow_mode) | default: 0 |
+| _[CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki)_ | [current_sequence](#current_sequence) | - |
+| _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ | [follow_mode](#follow_mode) | default: 0 |
 | _bool_ | [follow_prio_pause](#follow_prio_pause) | default: false |
 | _bool_ | [follow_target_pause](#follow_target_pause) | - |
-| _CamSequence3D_ | [look_at_target](#look_at_target) | default: false |
+| _[CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki)_ | [look_at_target](#look_at_target) | default: false |
 | _bool_ | [sequence_pause](#sequence_pause) | default: false |
 | _float_ | [shake_offset_duration](#shake_offset_duration) | default: 0.0 |
 | _Vector3_ | [shake_offset_intensity](#shake_offset_intensity) | default: Vector3(0, 0, 0) |
@@ -30,7 +30,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 | _float_ | [shake_rotation_intensity](#shake_rotation_intensity) | default: 0.0 |
 | _float_ | [shake_fov_duration](#shake_fov_duration) | default: 0.0 |
 | _Vector3_ | [shake_fov_intensity](#shake_fov_intensity) | default: Vector3(0, 0, 0) |
-| _CamTarget3D_ | [target](#target) | - |
+| _[CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)_ | [target](#target) | - |
 
 #### Methods
 
@@ -38,7 +38,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 | :-- | :-- |
 | _String_ | [apply_vcam3D_data(vcam3D: VirtualCam3D)](#apply_vcam3D_data) |
 | _void_ | [blend_to(vcam3D : VirtualCam3D, blend_data : BlendData3D)](#blend_to) |
-| _VirtualCam3D_ | [find_vcam_by_id(id : String)](#find_vcam_by_id) |
+| _[VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki)_ | [find_vcam_by_id(id : String)](#find_vcam_by_id) |
 | _float_ | [full_blend_duration()](#full_blend_duration) |
 | _void_ | [init_default_blend_data()](#init_default_blend_data) |
 | _void_ | [pause_blend()](#pause_blend) |
@@ -62,15 +62,15 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 | _void_ | [start_sequence_at(backwards : bool = false, index : int = 0)](#start_sequence_at) |
 | _void_ | [toggle_follow_prio()](#toggle_follow_prio) |
 | _void_ | [toggle_follow_target()](#toggle_follow_target) |
-| _CamSequence3D_ | [get_current_sequence()](#get_current_sequence) |
+| _[CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki)_ | [get_current_sequence()](#get_current_sequence) |
 | _void_ | [set_current_sequence(value : CamSequence3D)](#set_current_sequence) |
-| _FollowMode_ | [get_follow_mode()](#get_follow_mode) |
+| _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ | [get_follow_mode()](#get_follow_mode) |
 | _void_ | [set_follow_mode(value : FollowMode)](#set_follow_mode) |
 | _bool_ | [is_follow_prio_paused()](#is_follow_prio_paused) |
 | _void_ | [set_follow_prio_paused(value : bool)](#set_follow_prio_paused) |
 | _bool_ | [is_follow_target_paused()](#is_follow_target_paused) |
 | _void_ | [set_follow_target_paused(value : bool)](#set_follow_target_paused) |
-| _CamTarget3D_ | [get_target()](#get_target) |
+| _[CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)_ | [get_target()](#get_target) |
 | _void_ | [set_target(value : CamTarget3D)](#set_target) |
 
 #### Signals
@@ -96,30 +96,30 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 > * _signal_ prioritized_vcam3D_changed(vcam3D: Object, priority: int)\
 \
-> Emitted when any registered [VirtualCam3D] priority became higher than the previously highest priority [VirtualCam3D]. \
- > Returns the [VirtualCam3D] with the now highest priority as an integer. \
+> Emitted when any registered [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) priority became higher than the previously highest priority [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki). \
+ > Returns the [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) with the now highest priority as an integer. \
 > See [VirtualCam3D.priority]. \
 > \
-> It doesn't matter, if this [CineCam3D] acts on it.
+> It doesn't matter, if this [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/) acts on it.
 
 > * _signal_ sequence_completed()\
 \
-> Emitted when a sequence of blends, using [CamSequence3D] was completed.
+> Emitted when a sequence of blends, using [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) was completed.
 
 
 > * _signal_ sequence_paused()\
 \
-> Emitted when a sequence of blends, using [CamSequence3D] was paused. \
+> Emitted when a sequence of blends, using [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) was paused. \
 > See [CineCam3D.seq_pause]
 
 > * _signal_ sequence_resumed()\
 \
-> Emitted when a sequence of blends, using [CamSequence3D] was resumed. \
+> Emitted when a sequence of blends, using [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) was resumed. \
 > See [CineCam3D.seq_resume]
 
 > * _signal_ sequence_started()\
 \
-> Emitted when a sequence of blends, using [CamSequence3D] was started. See: \
+> Emitted when a sequence of blends, using [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) was started. See: \
 > ' [CineCam3D.start_sequence] \
 > ' [CineCam3D.start_sequence_at] \
 > ' [CineCam3D.seq_blend_to] \
@@ -128,7 +128,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 > * _signal_ sequence_stopped()\
 \
-> Emitted when a sequence of blends, using [CamSequence3D] was stopped. \
+> Emitted when a sequence of blends, using [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) was stopped. \
 > See [CineCam3D.seq_stop]
 
 > * _signal_ shake_offset_ended()\
@@ -165,42 +165,42 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 #### Enumerations
 
-> * _enum_  FollowMode: \
+> * _enum_  <a id="FollowMode">FollowMode</a>: \
 > \
 > Setings for [CineCam3D.follow_mode]. \
-> PRIO refers to the [VirtualCam3D] with the highest priority in the [SceneTree] only! \
-> TARGET is for [CamTarget3D] if it is set in [CineCam3D.target]! \
+> PRIO refers to the [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) with the highest priority in the [SceneTree] only! \
+> TARGET is for [CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki) if it is set in [CineCam3D.target]! \
 > \
 \
-> ' OFF = 0, \
+> ' <a id="OFF">OFF</a> = 0, \
 > Won't Follow anything. \
 \
-> ' PRIO = 1, \
+> ' <a id="PRIO">PRIO</a> = 1, \
 > Will constantly follow the it. \
 \
-> ' PRIO_ONESHOT = 2, \
+> ' <a id="PRIO_ONESHOT">PRIO_ONESHOT</a> = 2, \
 > Will follow it once. \
 \
-> ' PRIO_BLEND = 3, \
+> ' <a id="PRIO_BLEND">PRIO_BLEND</a> = 3, \
 > Will blend towards it once, using the data from [VirtualCam3D.blend_data]. \
 > If none are given, [CineCam3D.blend_data] will be used. \
 \
-> ' TARGET = 4, \
+> ' <a id="TARGET">TARGET</a> = 4, \
 > Will constantly follow the target. \
 \
-> ' TARGET_BLEND = 5 \
+> ' <a id="TARGET_BLEND">TARGET_BLEND</a> = 5 \
 > Will constantly blend towards the target. 
 
 
 
 #### Property Description
 
-> * _BlendData3D_ <a id="blend_data">blend_data<a/> \
+> * _[BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="blend_data">blend_data<a/> \
 > [SET] _set_blend_data(value) \
 > [GET] _get_blend_data() \
 \
 > The default blending data for this CineCam3D. \
-> Only used as default value for blending to [VirtualCam3D] and only if it has no [BlendData3D] set.
+> Only used as default value for blending to [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) and only if it has no [BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki) set.
  
 
 > * _bool_ <a id="blend_pause">blend_pause<a/> \
@@ -211,14 +211,14 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > See [CineCam3D.pause_blend].
  
 
-> * _CamSequence3D_ <a id="current_sequence">current_sequence<a/> \
+> * _[CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="current_sequence">current_sequence<a/> \
 > [SET] set_current_sequence(value) \
 > [GET] get_current_sequence() \
 \
-> Getter / Setter for the current [CamSequence3D].
+> Getter / Setter for the current [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki).
  
 
-> * _FollowMode_ <a id="follow_mode">follow_mode<a/> \
+> * _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ <a id="follow_mode">follow_mode<a/> \
 > [SET] set_follow_mode(value) \
 > [GET] get_follow_mode() \
 \
@@ -245,7 +245,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > [GET] _is_seq_paused() \
 \
 > Getter / Setter for pausing the camera sequence feature. \
-> See [CamSequence3D] and [CineCam3D.start_sequence].
+> See [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki) and [CineCam3D.start_sequence].
  
 
 > * _float_ <a id="shake_offset_duration">shake_offset_duration<a/> \
@@ -296,11 +296,11 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Can be increased during a shake to increase its intensity.
  
 
-> * _CamTarget3D_ <a id="target">target<a/> \
+> * _[CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="target">target<a/> \
 > [SET] set_target(value) \
 > [GET] get_target() \
 \
-> Getter / Setter for the current [CamTarget3D].
+> Getter / Setter for the current [CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki).
  
 
 
@@ -309,19 +309,19 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 > * _String_ <a id="apply_vcam3D_data">apply_vcam3D_data(vcam3D: VirtualCam3D)</a>\
 \
-> Applies all data from the given [VirtualCam3D] under Camera3D Section to this [CineCam3D].
+> Applies all data from the given [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) under Camera3D Section to this [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/).
 
 
 > * _void_ <a id="blend_to">blend_to(vcam3D : VirtualCam3D, blend_data : BlendData3D)</a>\
 \
-> Blends towards the given [VirtualCam3D], using the given [BlendData3D]. \
+> Blends towards the given [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki). \
 > You can use [CineCam3D.blend_data], [VirtualCam3D.blend_data] or data from any other source.
 
 
-> * _VirtualCam3D_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
+> * _[VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
 \
-> Returns the first [VirtualCam3D] with the given id. \
-> Will only search registered [VirtualCam3D]. \
+> Returns the first [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) with the given id. \
+> Will only search registered [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki). \
 > See [VirtualCam3D.vcam_id].
 
 
@@ -341,7 +341,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > * _void_ <a id="pause_blend">pause_blend()</a>\
 \
 > This will pause the currently running blend. \
-> Will only affect [CineCam3D.blend_to], [CineCam3D.PRIO_BLEND] or anything from [CamSequence3D].
+> Will only affect [CineCam3D.blend_to], [CineCam3D.PRIO_BLEND] or anything from [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki).
  
 
 > * _void_ <a id="pause_follow_prio">pause_follow_prio()</a>\
@@ -358,18 +358,18 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 > * _void_ <a id="prioritized_vcam">prioritized_vcam()</a>\
 \
-> Returns the prioritized [VirtualCam3D].
+> Returns the prioritized [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki).
 
 
 > * _void_ <a id="reposition_to_vcam">reposition_to_vcam(vcam : VirtualCam3D)</a>\
 \
-> Will teleport this Camera instantly to the given [VirtualCam3D].
+> Will teleport this Camera instantly to the given [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki).
 
 
 > * _void_ <a id="resume_blend">resume_blend()</a>\
 \
 > Resumes the currently running blend, regardless of the current state. \
-> Will only affect [CineCam3D.blend_to], [CineCam3D.PRIO_BLEND] or anything from [CamSequence3D].
+> Will only affect [CineCam3D.blend_to], [CineCam3D.PRIO_BLEND] or anything from [CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki).
  
 
 > * _void_ <a id="resume_follow_prio">resume_follow_prio()</a>\
@@ -386,17 +386,17 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 
 > * _void_ <a id="seq_blend_next">seq_blend_next()</a>\
 \
-> Blends to the next [VirtualCam3D] in the current [CineCam3D.current_sequence].
+> Blends to the next [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam3D.current_sequence].
 
 
 > * _void_ <a id="seq_blend_prev">seq_blend_prev()</a>\
 \
-> Blends to the previous [VirtualCam3D] in the current [CineCam3D.current_sequence].
+> Blends to the previous [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam3D.current_sequence].
 
 
 > * _void_ <a id="seq_blend_to">seq_blend_to(idx: int)</a>\
 \
-> Blends to the [VirtualCam3D] at the given index, in the current [CineCam3D.current_sequence].
+> Blends to the [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) at the given index, in the current [CineCam3D.current_sequence].
 
 
 > * _void_ <a id="seq_pause">seq_pause()</a>\
@@ -456,7 +456,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > See [CineCam3D.FollowMode], [CineCam3D.TARGET] and [CineCam3D.TARGET_BLEND].
 
 
-> * _CamSequence3D_ <a id="get_current_sequence">get_current_sequence()</a>\
+> * _[CamSequence3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="get_current_sequence">get_current_sequence()</a>\
 \
 > Getter for current_sequence.
 
@@ -466,7 +466,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Setter for current_sequence.
 
 
-> * _FollowMode_ <a id="get_follow_mode">get_follow_mode()</a>\
+> * _[FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode)_ <a id="get_follow_mode">get_follow_mode()</a>\
 \
 > Getter for follow_mode.
 
@@ -496,7 +496,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Setter for follow_target_paused.
 
 
-> * _CamTarget3D_ <a id="get_target">get_target()</a>\
+> * _[CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="get_target">get_target()</a>\
 \
 > Getter for target.
 
@@ -506,7 +506,7 @@ Features include camera shaking, camera blending to [VirtualCam3D], targeting [C
 > Setter for target.
 
 
-> * _CamTarget3D_ <a id="get_look_at_target">get_look_at_target()</a>\
+> * _[CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="get_look_at_target">get_look_at_target()</a>\
 \
 > Getter for look_at_target.
 
