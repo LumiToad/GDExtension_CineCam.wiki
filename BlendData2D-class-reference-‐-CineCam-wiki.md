@@ -1,10 +1,10 @@
 ### BlendData2D
-> Inherits: Resource < RefCounted < Object
+> Inherits: [Resource](https://docs.godotengine.org/en/stable/classes/class_resource.html) < [RefCounted](https://docs.godotengine.org/en/stable/classes/class_refcounted.html) < [Object](https://docs.godotengine.org/en/stable/classes/class_object.html)
 
 #### Description
 
-This help document refers to [BlendData2D] class! \
-Blending data for the [H_CineCam2D] / [H_VirtualCam2D]. 
+This help document refers to [BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/) class! \
+Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/) / [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki). 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad/) \
@@ -15,21 +15,21 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 
 | Type | Property | Hint | 
 | :-- | :-- | :-- | 
-| _BlendByType_ | [blend_by](#blend_by) | - |
+| _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ | [blend_by](#blend_by) | - |
 | _float_ | [blend_by_value](#blend_by_value) | - |
 | _String_ | [blend_name](#blend_name) | - |
 | _bool_ | [blend_rotation](#blend_rotation) | - |
-| _Callable_ | [callable](#callable) | - |
-| _Tween.EaseType_ | [ease](#ease) | - |
-| _Tween.TransitionType_ | [trans](#trans) | - |
+| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#callable) | - |
+| _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [ease](#ease) | - |
+| _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [trans](#trans) | - |
 | _bool_ | [on_start](#on_start) | - |
 | _bool_ | [on_complete](#on_complete) | - |
 
 #### Methods
 
-| Return | Method | 
+| Return | | 
 | :-- | :-- |
-| _BlendByType_ | [get_blend_by()](#get_blend_by) |
+| _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ | [get_blend_by()](#get_blend_by) |
 | _void_ | [set_blend_by(blend_by : BlendByType)](#set_blend_by) |
 | _float_ | [get_blend_by_value()](#get_blend_by_value) |
 | _void_ | [set_blend_by_value(value : float)](#set_blend_by_value) |
@@ -37,11 +37,11 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 | _void_ | [set_blend_name(name : String)](#set_blend_name) |
 | _bool_ | [is_blend_rotation()](#is_blend_rotation) |
 | _void_ | [set_blend_rotation(value : bool)](#set_blend_rotation) |
-| _Callable_ | [get_callable()](#get_callable) |
-| _void_ | [set_callable(callable : Callable)](#set_callable) |
-| _Tween.EaseType_ | [get_ease()](#get_ease) |
+| _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ | [get_callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#get_callable) |
+| _void_ | [set_callable(callable : Callable)](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#set_callable) |
+| _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [get_ease()](#get_ease) |
 | _void_ | [set_ease(ease : Tween.EaseType)](#set_ease) |
-| _Tween.TransitionType_ | [get_trans()](#get_trans) |
+| _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ | [get_trans()](#get_trans) |
 | _void_ | [set_trans(trans : Tween.TransitionType)](#set_trans) |
 | _bool_ | [get_callable_on_start()](#get_callable_on_start) |
 | _void_ | [set_callable_on_start(value : bool)](#set_callable_on_start) |
@@ -49,13 +49,12 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 | _void_ | [set_callable_on_complete(value : bool)](#set_callable_on_complete) |
 
 
-
 #### Enumerations
 
 > * _enum_ <a id="BlendByType">BlendByType</a>: \
 > \
-> Controls how the [member H_BlendData2D.blend_by_value] is being used. \
-> You can retrieve the full duration of the blend with [method H_CineCam2D.full_blend_duration]. \
+> Controls how the [BlendData2D.blend_by_value](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#blend_by_value) is being used. \
+> You can retrieve the full duration of the blend with [CineCam2D.full_blend_duration](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#full_blend_duration). \
 > \
 \
 > ' <a id="DURATION">DURATION</a> = 0, \
@@ -69,12 +68,12 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 
 #### Property Description
 
-> * _BlendByType_ <a id="blend_by">blend_by<a/> \
+> * _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ <a id="blend_by">blend_by<a/> \
 > [SET] set_blend_by(value) \
 > [GET] get_blend_by() \
 \
 > Getter / Setter for the current blend_by property. \
-> See [enum H_BlendData2D.BlendByType]
+> See [BlendData2D.BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)
  
 
 > * _float_ <a id="blend_by_value">blend_by_value<a/> \
@@ -82,9 +81,9 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > [GET] get_blend_by_value() \
 \
 > Getter / Setter for the blend by value. \
-> This if [member H_BlendData2D.blend_by] is set to [constant H_BlendData2D.DURATION], this will be used as seconds. \
-> If set to [constant H_BlendData2D.SPEED], it will be used as a relative speed value. \
-> See [enum H_BlendData2D.BlendByType] for more information. \
+> This if [BlendData2D.blend_by](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#blend_by) is set to [BlendData2D.DURATION](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#DURATION), this will be used as seconds. \
+> If set to [BlendData2D.SPEED](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#SPEED), it will be used as a relative speed value. \
+> See [BlendData2D.BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType) for more information. \
 > In both cases, these values will be used by an internal tween, so there is no need to delta time them.
  
 
@@ -93,7 +92,7 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > [GET] get_blend_name() \
 \
 > Getter / Setter for the name of the blend. \
-> This is used as an ID for [method H_CineCam2D.find_vcam_by_id].
+> This is used as an ID for [CineCam2D.find_vcam_by_id](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#find_vcam_by_id).
  
 
 > * _bool_ <a id="blend_rotation">blend_rotation<a/> \
@@ -101,33 +100,33 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > [GET] is_blend_rotation() \
 \
 > Getter / Setter for blend rotation property. \
-> If set to true, the blend will also rotate the [H_CineCam2D] to match the rotation of the given [H_VirtualCam2D].
+> If set to true, the blend will also rotate the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/) to match the rotation of the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki).
  
 
-> * _Callable_ <a id="callable">callable<a/> \
+> * _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ <a id="callable">callable<a/> \
 > [SET] set_callable(value) \
 > [GET] get_callable() \
 \
-> Getter / Setter for the optional callable. \
-> You can add a [Callable] to the blend_data, which will be called by the [H_CineCam2D], \
+> Getter / Setter for the optional [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html). \
+> You can add a [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html) to the blend data, which will be called by the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/), \
 > either on the start of the blend of when its complete. \
-> See [member H_BlendData2D.on_start] / [member H_BlendData2D.on_complete] for this.
+> See [BlendData2D.on_start](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#on_start) / [BlendData2D.on_complete](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#on_complete) for this.
  
 
-> * _Tween.EaseType_ <a id="ease">ease<a/> \
+> * _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="ease">ease<a/> \
 > [SET] set_ease(value) \
 > [GET] get_ease() \
 \
 > Getter / Setter for the ease type of the blend. \
-> See [enum Tween.EaseType] for more info.
+> See [[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)] for more info.
  
 
-> * _Tween.TransitionType_ <a id="trans">trans<a/> \
+> * _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="trans">trans<a/> \
 > [SET] set_trans(value) \
 > [GET] get_trans() \
 \
 > Getter / Setter for the transition type of the blend. \
-> See [enum Tween.TransitionType] for more info.
+> See [[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)] for more info.
  
 
 > * _bool_ <a id="on_start">on_start<a/> \
@@ -135,7 +134,7 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > [GET] get_callable_on_start() \
 \
 > Getter / Setter for the on start property. \
-> If this is set to true, [member H_BlendData2D.callable] will be called on the start of the blend.
+> If this is set to true, [BlendData2D.callable] will be called on the start of the blend.
  
 
 > * _bool_ <a id="on_complete">on_complete<a/> \
@@ -143,14 +142,14 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > [GET] get_callable_on_complete() \
 \
 > Getter / Setter for the on complete property. \
-> If this is set to true, [member H_BlendData2D.callable] will be called when the blend is complete.
+> If this is set to true, [BlendData2D.callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#callable) will be called when the blend is complete.
  
 
 
 
-#### Method Descriptions
+#### Descriptions
 
-> * _BlendByType_ <a id="get_blend_by">get_blend_by()</a>\
+> * _[BlendByType](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#BlendByType)_ <a id="get_blend_by">get_blend_by()</a>\
 \
 > Getter for blend_by.
 
@@ -190,37 +189,37 @@ Blending data for the [H_CineCam2D] / [H_VirtualCam2D].
 > Setter for blend_rotation.
 
 
-> * _Callable_ <a id="get_callable">get_callable()</a>\
+> * _[Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html)_ <a id="get_callable">get_callable()</a>\
 \
-> Getter for callable.
+> Getter for [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html).
 
 
 > * _void_ <a id="set_callable">set_callable(callable : Callable)</a>\
-\
-> Setter for callable.
+\ 
+> Setter for [Callable](https://docs.godotengine.org/en/stable/classes/class_callable.html).
 
 
-> * _Tween.EaseType_ <a id="get_ease">get_ease()</a>\
+> * _[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="get_ease">get_ease()</a>\
 \
 > Getter for ease.
 
 
-> * _void_ <a id="set_ease">set_ease(ease : Tween.EaseType)</a>\
+> * _void_ <a id="set_ease">set_ease(ease : [Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations))</a>\
 \
 > Setter for ease.
 
 
-> * _Tween.TransitionType_ <a id="get_trans">get_trans()</a>\
+> * _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="get_trans">get_trans()</a>\
 \
 > Getter for trans.
 
 
-> * _void_ <a id="set_trans">set_trans(trans : Tween.TransitionType)</a>\
+> * _void_ <a id="set_trans">set_trans(trans : [Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations))</a>\
 \
 > Setter for trans.
 
 
-> * _bool_ <a id="get_callable_on_start">get_callable_on_start()</a>\
+> * _bool_ <a id="get_callable">get_callable()</a>\
 \
 > Getter for on_start.
 
