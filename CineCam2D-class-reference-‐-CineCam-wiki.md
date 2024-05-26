@@ -5,7 +5,7 @@
 
 This help document refers to [CineCam2D] class! \
 Main Camera for the [CineCam2D]. \
-Features include camera shaking, camera blending to [VirtualCam2D], targeting [CamTarget2D] and more. 
+Features include camera shaking, camera blending to [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), targeting [CamTarget2D] and more. 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
@@ -95,9 +95,9 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 
 > * _signal_ prioritized_vcam2D_changed(vcam2D: Object, priority: int)\
 \
-> Emitted when any registered [VirtualCam2D] priority became higher than the previously highest priority [VirtualCam2D]. \
- > Returns the [VirtualCam2D] with the now highest priority as an integer. \
-> See [VirtualCam2D.priority]. \
+> Emitted when any registered [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) priority became higher than the previously highest priority [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki). \
+ > Returns the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) with the now highest priority as an integer. \
+> See [VirtualCam2D.priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#priority). \
 > \
 > It doesn't matter, if this [CineCam2D] acts on it.
 
@@ -167,7 +167,7 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 > * _enum_  FollowMode: \
 > \
 > Setings for [CineCam2D.follow_mode]. \
-> PRIO refers to the [VirtualCam2D] with the highest priority in the [SceneTree] only! \
+> PRIO refers to the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) with the highest priority in the [SceneTree] only! \
 > TARGET is for [CamTarget2D] if it is set in [CineCam2D.target]! \
 > \
 \
@@ -181,7 +181,7 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 > Will follow it once. \
 \
 > ' PRIO_BLEND = 3, \
-> Will blend towards it once, using the data from [VirtualCam2D.blend_data]. \
+> Will blend towards it once, using the data from [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data). \
 > If none are given, [CineCam2D.blend_data] will be used. \
 \
 > ' TARGET = 4, \
@@ -199,7 +199,7 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 > [GET] _get_blend_data() \
 \
 > The default blending data for this CineCam2D. \
-> Only used as default value for blending to [VirtualCam2D] and only if it has no [BlendData2D] set.
+> Only used as default value for blending to [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) and only if it has no [BlendData2D] set.
  
 
 > * _bool_ <a id="blend_pause">blend_pause<a/> \
@@ -308,20 +308,20 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 
 > * _String_ <a id="apply_vcam2D_data">apply_vcam2D_data(vcam2D: VirtualCam2D)</a>\
 \
-> Applies all data from the given [VirtualCam2D] under Camera2D Section to this [CineCam2D].
+> Applies all data from the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) under Camera2D Section to this [CineCam2D].
 
 
 > * _void_ <a id="blend_to">blend_to(vcam2D : VirtualCam2D, blend_data : BlendData2D)</a>\
 \
-> Blends towards the given [VirtualCam2D], using the given [BlendData2D]. \
-> You can use [CineCam2D.blend_data], [VirtualCam2D.blend_data] or data from any other source.
+> Blends towards the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData2D]. \
+> You can use [CineCam2D.blend_data], [VirtualCam2D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#blend_data) or data from any other source.
 
 
 > * _VirtualCam2D_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
 \
-> Returns the first [VirtualCam2D] with the given id. \
-> Will only search registered [VirtualCam2D]. \
-> See [VirtualCam2D.vcam_id].
+> Returns the first [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) with the given id. \
+> Will only search registered [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki). \
+> See [VirtualCam2D.vcam_id](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki#vcam_id).
 
 
 > * _float_ <a id="full_blend_duration">full_blend_duration()</a>\
@@ -357,12 +357,12 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 
 > * _void_ <a id="prioritized_vcam">prioritized_vcam()</a>\
 \
-> Returns the prioritized [VirtualCam2D].
+> Returns the prioritized [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki).
 
 
 > * _void_ <a id="reposition_to_vcam">reposition_to_vcam(vcam : VirtualCam2D)</a>\
 \
-> Will teleport this Camera instantly to the given [VirtualCam2D].
+> Will teleport this Camera instantly to the given [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki).
 
 
 > * _void_ <a id="resume_blend">resume_blend()</a>\
@@ -385,17 +385,17 @@ Features include camera shaking, camera blending to [VirtualCam2D], targeting [C
 
 > * _void_ <a id="seq_blend_next">seq_blend_next()</a>\
 \
-> Blends to the next [VirtualCam2D] in the current [CineCam2D.current_sequence].
+> Blends to the next [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence].
 
 
 > * _void_ <a id="seq_blend_prev">seq_blend_prev()</a>\
 \
-> Blends to the previous [VirtualCam2D] in the current [CineCam2D.current_sequence].
+> Blends to the previous [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) in the current [CineCam2D.current_sequence].
 
 
 > * _void_ <a id="seq_blend_to">seq_blend_to(idx: int)</a>\
 \
-> Blends to the [VirtualCam2D] at the given index, in the current [CineCam2D.current_sequence].
+> Blends to the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) at the given index, in the current [CineCam2D.current_sequence].
 
 
 > * _void_ <a id="seq_pause">seq_pause()</a>\
