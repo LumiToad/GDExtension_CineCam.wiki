@@ -98,7 +98,7 @@ Features include camera shaking, camera blending to [VirtualCam3D](https://githu
 \
 > Emitted when any registered [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) priority became higher than the previously highest priority [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki). \
  > Returns the [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) with the now highest priority as an integer. \
-> See [VirtualCam3D.priority]. \
+> See [VirtualCam3D.priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/#priority). \
 > \
 > It doesn't matter, if this [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/) acts on it.
 
@@ -182,7 +182,7 @@ Features include camera shaking, camera blending to [VirtualCam3D](https://githu
 > Will follow it once. \
 \
 > ' <a id="PRIO_BLEND">PRIO_BLEND</a> = 3, \
-> Will blend towards it once, using the data from [VirtualCam3D.blend_data]. \
+> Will blend towards it once, using the data from [VirtualCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data). \
 > If none are given, [CineCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data) will be used. \
 \
 > ' <a id="TARGET">TARGET</a> = 4, \
@@ -315,21 +315,21 @@ Features include camera shaking, camera blending to [VirtualCam3D](https://githu
 > * _void_ <a id="blend_to">blend_to(vcam3D : VirtualCam3D, blend_data : BlendData3D)</a>\
 \
 > Blends towards the given [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki), using the given [BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki). \
-> You can use [CineCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data), [VirtualCam3D.blend_data] or data from any other source.
+> You can use [CineCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data), [VirtualCam3D.blend_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/#blend_data) or data from any other source.
 
 
 > * _[VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="find_vcam_by_id">find_vcam_by_id(id : String)</a>\
 \
 > Returns the first [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki) with the given id. \
 > Will only search registered [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki). \
-> See [VirtualCam3D.vcam_id].
+> See [VirtualCam3D.vcam_id](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki/#vcam_id).
 
 
 > * _float_ <a id="full_blend_duration">full_blend_duration()</a>\
 \
 > Returns the full duration of the current blend. \
-> This is either [BlendData3D.blend_by_value] if [BlendData3D.blend_by] is set to [BlendData3D.DURATION] \
-> or a calculated duration, if set to [BlendData3D.SPEED]. \
+> This is either [BlendData3D.blend_by_value](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#blend_by_value) if [BlendData3D.blend_by](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#blend_by) is set to [BlendData3D.DURATION](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#DURATION) \
+> or a calculated duration, if set to [BlendData3D.SPEED](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/#SPEED). \
 > Will return -1 if the blend has not started yet.
 
 
@@ -411,7 +411,7 @@ Features include camera shaking, camera blending to [VirtualCam3D](https://githu
 
 > * _void_ <a id="seq_stop">seq_stop()</a>\
 \
-> Stops the current running sequence and resets its [CamSequence3D.current_idx].
+> Stops the current running sequence and resets its [CamSequence3D.current_idx](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence3D-class-reference-%E2%80%90-CineCam-wiki/#current_idx).
 
 
 > * _void_ <a id="shake_offset">shake_offset(intensity : Vector3, duration : float, ease : Tween.EaseType, trans : Tween.TransitionType)</a>\
