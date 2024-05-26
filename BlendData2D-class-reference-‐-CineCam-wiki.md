@@ -118,7 +118,7 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_ease() \
 \
 > Getter / Setter for the ease type of the blend. \
-> See [[Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)] for more info.
+> See [Tween.EaseType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations) for more info.
  
 
 > * _[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)_ <a id="trans">trans<a/> \
@@ -126,7 +126,7 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_trans() \
 \
 > Getter / Setter for the transition type of the blend. \
-> See [[Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations)] for more info.
+> See [Tween.TransitionType](https://docs.godotengine.org/en/stable/classes/class_tween.html#enumerations) for more info.
  
 
 > * _bool_ <a id="on_start">on_start<a/> \
@@ -134,7 +134,7 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 > [GET] get_callable_on_start() \
 \
 > Getter / Setter for the on start property. \
-> If this is set to true, [BlendData2D.callable] will be called on the start of the blend.
+> If this is set to true, [BlendData2D.callable](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/#callable) will be called on the start of the blend.
  
 
 > * _bool_ <a id="on_complete">on_complete<a/> \
