@@ -3,10 +3,10 @@
 
 #### Description
 
-This help document refers to [CamSequence2D] class! \
-This node is only useful in combination with [H_VirtualCam2D] and [H_CineCam2D]. \
-Attach [H_VirtualCam2D] nodes to this sequence. Then a [H_CineCam2D] can access it using various methods. \
-Will automatically reload the internal array of virtual cameras on [constant Node.NOTIFICATION_CHILD_ORDER_CHANGED]. 
+This help document refers to [CamSequence2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamSequence2D-class-reference-%E2%80%90-CineCam-wiki/) class! \
+This node is only useful in combination with [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) and [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki). \
+Attach [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) nodes to this sequence. Then a [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki) can access it using various methods. \
+Will automatically reload the internal array of virtual cameras on [Node.NOTIFICATION_CHILD_ORDER_CHANGED](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-constant-notification-child-order-changed). 
  
 #### Links
 [Link1](https://lnk.bio/LumiToad) \
@@ -21,11 +21,11 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 
 #### Methods
 
-| Return | Method | 
+| Return | | 
 | :-- | :-- |
-| _VirtualCam2D_ | [current_vcam()](#current_vcam) |
-| _Array[VirtualCam2D]_ | [get_vcam2d_array()](#get_vcam2d_array) |
-| _VirtualCam2D_ | [vcam2d_at(index: int)](#vcam2d_at) |
+| _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ | [current_vcam()](#current_vcam) |
+| _[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)]_ | [get_vcam2d_array()](#get_vcam2d_array) |
+| _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ | [vcam2d_at(index: int)](#vcam2d_at) |
 | _int_ | [get_current_idx()](#get_current_idx) |
 | _void_ | [set_current_idx(value : int)](#set_current_idx) |
 
@@ -33,7 +33,7 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 > * _signal_ index_changed(vcam2d : Object, index : int)\
 \
 > Will be emitted, when the index of the currently selected virtual camera has changed. \
-> Returns [H_VirtualCam2D] and the current index
+> Returns [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) and the current index
 
 
 
@@ -49,25 +49,25 @@ Will automatically reload the internal array of virtual cameras on [constant Nod
 
 
 
-#### Method Descriptions
+#### Descriptions
 
-> * _VirtualCam2D_ <a id="current_vcam">current_vcam()</a>\
+> * _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="current_vcam">current_vcam()</a>\
 \
-> Returns the currently selected [H_VirtualCam2D]. \
+> Returns the currently selected [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki). \
 > That means, that if the sequence is running, the target for the currently running blend is returned. 
 
 
-> * _Array[VirtualCam2D]_ <a id="get_vcam2d_array">get_vcam2d_array()</a>\
+> * _[Array](https://docs.godotengine.org/en/stable/classes/class_array.html)[[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)]_ <a id="get_vcam2d_array">get_vcam2d_array()</a>\
 \
-> Returns all [H_VirtualCam2D] that are registred to this node. \
-> This is basically the [H_VirtualCam2D] children of this node. \
+> Returns all [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) that are registred to this node. \
+> This is basically the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) children of this node. \
 > When virtual cams are added, removed or changed in order, the internal array will changed automatically. \
-> You can use this method after such a change to get the new array. 
+> You can use this after such a change to get the new array. 
 
 
-> * _VirtualCam2D_ <a id="vcam2d_at">vcam2d_at(index: int)</a>\
+> * _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ <a id="vcam2d_at">vcam2d_at(index: int)</a>\
 \
-> Returns the [H_VirtualCam2D] at given index of the internal array. 
+> Returns the [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) at given index of the internal array. 
 
 
 > * _int_ <a id="get_current_idx">get_current_idx()</a>\
