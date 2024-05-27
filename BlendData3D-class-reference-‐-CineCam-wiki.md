@@ -5,11 +5,6 @@
 
 This help document refers to [BlendData3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData3D-class-reference-%E2%80%90-CineCam-wiki/) class! \
 Blending data for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/) / [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki). 
- 
-#### Links
-[Link1](https://lnk.bio/LumiToad/) \
-[Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad/)
 
 #### Properties
 
