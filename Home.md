@@ -6,6 +6,7 @@ Available for Windows and Linux/Unix - 32/64 bit
 See the [example project](https://github.com/LumiToad/CineCam_Example) for a small overview!
 
 ## Guides
+* [Installation and download guide](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Installation-and-download-guide)
 * [Getting started](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Getting-started)
 
 ## Features
