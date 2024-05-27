@@ -11,6 +11,7 @@ See the [example project](https://github.com/LumiToad/CineCam_Example) for a sma
 
 ## Features
 * [Camera blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki)
+* [Easy camera shaking](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Easy-camera-shaking-%E2%80%90-CineCam-wiki)
 * [Following a target](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Following-a-target)
 * [Manual camera blending](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Manual-camera-blending)
 * [Setup virtual camera data for later use](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Setup-virtual-camera-data-for-later-use)
