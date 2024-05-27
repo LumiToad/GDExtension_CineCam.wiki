@@ -3,6 +3,8 @@ Welcome to the wiki for the [GDExtension](https://docs.godotengine.org/en/stable
 Developed for Godot Engine 4.2.2.<br />
 Available for Windows and Linux/Unix - 32/64 bit
 
+See the [example project](https://github.com/LumiToad/CineCam_Example) for a small overview!
+
 ## Guides
 * [Getting Started in 2D](#)
 * [Getting Started in 3D](#)
