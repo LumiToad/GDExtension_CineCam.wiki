@@ -6,11 +6,9 @@
 This help document refers to [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/) class! \
 Main Camera for the [CineCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam3D-class-reference-%E2%80%90-CineCam-wiki/). \
 Features include camera shaking, camera blending to [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki), targeting [CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki) and more. 
- 
+
 #### Links
-[Link1](https://lnk.bio/LumiToad) \
-[Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad)
+[Camera shaking](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Easy-camera-shaking-%E2%80%90-CineCam-wiki)
 
 #### Properties
 
