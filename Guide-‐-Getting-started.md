@@ -9,7 +9,7 @@ VirtualCam:
 * [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam3D-class-reference-%E2%80%90-CineCam-wiki)
 
 Every Feature of the CineCam GDExtension requires at least a CineCam and a VirtualCam. \
-**The CineCam has to be lower than at least one VirtualCam!** \
+**_The CineCam has to be lower than at least one VirtualCam in the SceneTree at the start of the scene!_** \
 \
 A CineCam inherits from a normal camera. So you can use it as any normal camera. \
 \
