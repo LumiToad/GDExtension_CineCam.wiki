@@ -9,9 +9,7 @@ Attach [VirtualCam3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/Virtu
 Will automatically reload the internal array of virtual cameras on [Node.NOTIFICATION_CHILD_ORDER_CHANGED](https://docs.godotengine.org/en/stable/classes/class_node.html#class-node-constant-notification-child-order-changed). 
  
 #### Links
-[Link1](https://lnk.bio/LumiToad) \
-[Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad)
+[CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends) 
 
 #### Properties
 
