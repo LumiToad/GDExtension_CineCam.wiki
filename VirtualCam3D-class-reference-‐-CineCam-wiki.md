@@ -19,7 +19,8 @@ Using [CineCam3D.apply_vcam3d_data](https://github.com/LumiToad/GDExtension_Cine
 #### Links
 [Manual camera blending](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Manual-camera-blending) \
 [Blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki) \
-[CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends)
+[CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends) \
+[Setup virtual camera data for later use](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Setup-virtual-camera-data-for-later-use)
 
 #### Properties
 
