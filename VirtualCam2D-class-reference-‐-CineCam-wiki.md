@@ -17,9 +17,9 @@ They also contain all the properties of a [Camera2D] as dummy values without any
 Using [CineCam2D.apply_vcam2d_data](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#apply_vcam2d_data), you can copy the data to your currently runing [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki). 
  
 #### Links
-[Link1](https://lnk.bio/LumiToad) \
-[Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad)
+[Manual camera blending](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Manual-camera-blending) \
+[Blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki) \
+[CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends)
 
 #### Properties
 
