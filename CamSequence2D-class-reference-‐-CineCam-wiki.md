@@ -28,6 +28,12 @@ Will automatically reload the internal array of virtual cameras on [Node.NOTIFIC
 | _[VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki)_ | [vcam2d_at(index: int)](#vcam2d_at) |
 | _int_ | [get_current_idx()](#get_current_idx) |
 | _void_ | [set_current_idx(value : int)](#set_current_idx) |
+| _bool_ | [get_is_draw_debug_lines()](#get_is_draw_debug_lines) |
+| _void_ | [set_is_draw_debug_lines(value : bool)](#set_is_draw_debug_lines) |
+| _Color_ | [get_debug_lines_color(value : Color)](#get_debug_lines_color) |
+| _void_ | [set_debug_lines_color(value : Color)](#set_debug_lines_color) |
+| _float_ | [get_debug_lines_width()](#get_debug_lines_width) |
+| _void_ | [set_debug_lines_width(value : float)](#set_debug_lines_width) |
 
 #### Signals
 > * _signal_ index_changed(vcam2d : Object, index : int)\
@@ -46,8 +52,26 @@ Will automatically reload the internal array of virtual cameras on [Node.NOTIFIC
 \
 > Getter / Setter for the current index of the sequence. 
  
+> * _bool_ <a id="_draw_debug_lines">_draw_debug_lines<a/> \
+> [SET] set_is_draw_debug_lines(value : bool) \
+> [GET] get_is_draw_debug_lines() \
+\
+> Getter / Setter for _draw_debug_lines property. \
+> Will draw debug lines between [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki) nodes, in order of sequence execution.
 
+> * _Color_ <a id="_debug_lines_color">_debug_lines_color<a/> \
+> [SET] set_debug_lines_color(value : Color) \
+> [GET] get_debug_lines_color() \
+\
+> Getter / Setter for _is_draw_debug_color property. \
+> Color for debug lines.
 
+> * _Color_ <a id="_debug_lines_width">_debug_lines_width<a/> \
+> [SET] set_debug_lines_width(value : float) \
+> [GET] get_debug_lines_width() \
+\
+> Getter / Setter for _is_draw_debug_width property. \
+> Width for debug lines.
 
 #### Descriptions
 
@@ -80,3 +104,31 @@ Will automatically reload the internal array of virtual cameras on [Node.NOTIFIC
 > Setter for current_idx. 
 
 
+> * _bool_ <a id="get_is_draw_debug_lines">get_is_draw_debug_lines()</a>\
+\
+> Getter for draw_debug_lines.
+
+
+> * void <a id="get_is_draw_debug_lines">get_is_draw_debug_lines(value : bool)</a>\
+\
+> Setter for draw_debug_lines.
+
+
+> * _Color_ <a id="get_debug_lines_color">get_debug_lines_color()</a>\
+\
+> Getter for debug_lines_color.
+
+
+> * void <a id="set_debug_lines_color">set_debug_lines_color(value : Color)</a>\
+\
+> Setter for debug_lines_color.
+
+
+> * _float_ <a id="get_debug_lines_width">get_debug_lines_width()</a>\
+\
+> Getter for debug_lines_width.
+
+
+> * void <a id="set_debug_lines_width">set_debug_lines_width(value : float)</a>\
+\
+> Setter for debug_lines_width.
