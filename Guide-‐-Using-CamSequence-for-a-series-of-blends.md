@@ -17,7 +17,7 @@ Create a CamSequence node and attach VirtualCam nodes as children. \
 They will automatically update the children, if they change in order or get freed / instanced. \\
 Then assign a CamSequence node to the current_sequence property of a CineCam. \
 Using the cinecam start_sequence() method, you can start the sequence. \
-See the corresponding methods in CineCam to see all your options. \
+See the corresponding methods in CineCam to see all your options.
 
 ```gdscript
 extends CineCam3D
