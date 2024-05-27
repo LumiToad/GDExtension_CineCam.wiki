@@ -8,6 +8,7 @@ See the [example project](https://github.com/LumiToad/CineCam_Example) for a sma
 ## Guides
 * [Installation and download guide](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Installation-and-download-guide)
 * [Getting started](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Getting-started)
+* [Useful to know]()
 
 ## Features
 * [Camera blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki)
