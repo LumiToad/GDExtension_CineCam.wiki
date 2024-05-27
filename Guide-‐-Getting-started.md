@@ -13,7 +13,7 @@ Every feature of the CineCam GDExtension requires at least a CineCam and a Virtu
 \
 A CineCam inherits from a normal camera. So you can use it as any normal camera. \
 \
-You can now setup VirtualCam nodes, either as a future setup for a camera, using the Camera dummy data of the VirtualCam, \
+You can now setup VirtualCam nodes, either as a future setup for a camera, using the camera dummy data of the VirtualCam, \
 or as spots in the room, where the CineCam can either teleport or blend to. \
 \
 See the [example project](https://github.com/LumiToad/CineCam_Example) for reference!
