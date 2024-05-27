@@ -10,11 +10,11 @@ See the [example project](https://github.com/LumiToad/CineCam_Example) for a sma
 * [Getting Started in 3D](#)
 
 ## Features
-* [Camera blending by priority](#)
-* [Manual camera blending](#)
-* [Blend from virtual camera to virtual camera](#)
-* [Following a target](#)
-* [Setup virtual camera data for later use](#)
+* [Camera blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki)
+* [Manual camera blending](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Manual-camera-blending)
+* [Using CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Using-CamSequence-for-a-series-of-blends)
+* [Following a target](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Following-a-target)
+* [Setup virtual camera data for later use](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Setup-virtual-camera-data-for-later-use)
 
 ## Public Classes
 These classes are useable from within Godot.
