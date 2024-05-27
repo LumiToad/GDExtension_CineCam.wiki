@@ -6,8 +6,7 @@ Available for Windows and Linux/Unix - 32/64 bit
 See the [example project](https://github.com/LumiToad/CineCam_Example) for a small overview!
 
 ## Guides
-* [Getting Started in 2D](#)
-* [Getting Started in 3D](#)
+* [Getting started](https://github.com/LumiToad/GDExtension_CineCam/wiki/Guide-%E2%80%90-Getting-started)
 
 ## Features
 * [Camera blending by priority](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Camera-blending-by-priority-%E2%80%90-CineCam-wiki)
