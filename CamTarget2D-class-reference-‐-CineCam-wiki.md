@@ -9,9 +9,7 @@ This node is used as a "carrot on a stick" for a [CineCam2D](https://github.com/
 See [CineCam2D.target](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#target) and [CineCam2D.FollowMode](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/#FollowMode) for more infos.
  
 #### Links
-[Link1](https://lnk.bio/LumiToad) \
-[Link2](https://www.linkedin.com/in/LumiToad/) \
-[Link3](https://github.com/LumiToad)
+[Following a target](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Following-a-target)
 
 #### Properties
 
