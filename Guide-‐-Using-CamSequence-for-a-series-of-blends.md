@@ -14,7 +14,8 @@ CamSequence:
 
 You can use a CamSequence node in combination with VirtualCam nodes, to create a series of blends. \
 Create a CamSequence node and attach VirtualCam nodes as children. \
-They will automatically update the children, if they change in order or get freed / instanced. \\
+They will automatically update the children, if they change in order or get freed / instanced. \
+\
 Then assign a CamSequence node to the current_sequence property of a CineCam. \
 Using the cinecam start_sequence() method, you can start the sequence. \
 See the corresponding methods in CineCam to see all your options.
