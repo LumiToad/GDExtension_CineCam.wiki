@@ -20,9 +20,10 @@ Using the cinecam start_sequence() method, you can start the sequence. \
 See the corresponding methods in CineCam to see all your options.
 
 ```gdscript
-extends CineCam3D
+extends CineCam2D
 
 func _ready():
+    current_sequence = %CamSequence2D
     start_sequence()
     ## You can start a sequence in reverse.
     ## start_sequence(true)
