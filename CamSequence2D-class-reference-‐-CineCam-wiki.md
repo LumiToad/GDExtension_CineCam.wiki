@@ -11,6 +11,11 @@ Will automatically reload the internal array of virtual cameras on [Node.NOTIFIC
 #### Links
 [CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends) 
 
+<details>
+<summary>Inspector</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/4b2c7d55-2b1e-4840-b953-2c41e517f037"></img>
+</details>
+
 #### Properties
 
 | Type | Property | Hint | 
