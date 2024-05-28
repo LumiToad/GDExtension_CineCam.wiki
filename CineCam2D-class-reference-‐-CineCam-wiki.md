@@ -10,7 +10,10 @@ Features include camera shaking, camera blending to [VirtualCam2D](https://githu
 #### Links
 [Camera shaking](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Easy-camera-shaking-%E2%80%90-CineCam-wiki)
 
-![CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/486a409a-931b-4d15-a1e6-2bdeb9b7aeeb)
+<details>
+<summary>Inspector</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/486a409a-931b-4d15-a1e6-2bdeb9b7aeeb"></img>
+</details>
 
 #### Properties
 
