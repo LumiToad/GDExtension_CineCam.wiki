@@ -11,6 +11,11 @@ See [CineCam2D.target](https://github.com/LumiToad/GDExtension_CineCam/wiki/Cine
 #### Links
 [Following a target](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Following-a-target)
 
+<details>
+<summary>Inspector</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/b94d3426-59a4-4630-817a-39e34a267b10"></img>
+</details>
+
 #### Properties
 
 | Type | Property | Hint | 
