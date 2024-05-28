@@ -6,6 +6,9 @@
 This help document refers to [BlendData2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/BlendData2D-class-reference-%E2%80%90-CineCam-wiki/) class! \
 Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/) / [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki). 
 
+#### Links
+[Godot tweening cheat sheet](https://www.reddit.com/r/godot/comments/frqzup/godot_tweening_cheat_sheet/)
+
 #### Properties
 
 | Type | Property | Hint | 
