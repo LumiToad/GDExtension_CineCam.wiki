@@ -10,7 +10,13 @@ Many Plugins, GDExtensions or even asset packs are using a folder called "addon"
 If your project already has one of these, you can add the "cinecam" folder into your current addon folder. \
 Otherwise just add the whole addon folder to your project files. \
 It works anywhere, but should be placed in root. \
-You will need the files for every OS, if you want to build your game for other OS as well. 
+You will need the files for every OS, if you want to build your game for other OS as well. \
+
+If done correctly, the output window will greet you like this! \
+<details>
+<summary>Show greeting</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/b3cebaee-ef5d-4027-94b6-05ff857a43aa"></img>
+</details>
 
 ## Adding help files
 
