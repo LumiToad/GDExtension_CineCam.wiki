@@ -14,7 +14,7 @@ You will need the files for every OS, if you want to build your game for other O
 
 ## Adding help files
 
-It is recommended to add the "help" folder to the root of your project as well. \
+It is recommended to add the "help" folder to the "addons" folder of your project as well. \
 Currently is not really possible to add documentation to the in-editor help. \
 That is why the "help" folder has a documentation of each class with the "H_" prefix included. \
 Press F1 and search for "H_CineCam2D" for example. \
