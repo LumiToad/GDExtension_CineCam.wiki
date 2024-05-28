@@ -6,9 +6,11 @@
 This help document refers to [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/) class! \
 Main Camera for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CineCam2D-class-reference-%E2%80%90-CineCam-wiki/). \
 Features include camera shaking, camera blending to [VirtualCam2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/VirtualCam2D-class-reference-%E2%80%90-CineCam-wiki), targeting [CamTarget2D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget2D-class-reference-%E2%80%90-CineCam-wiki) and more. 
- 
+
 #### Links
 [Camera shaking](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Easy-camera-shaking-%E2%80%90-CineCam-wiki)
+
+![CineCam2D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/486a409a-931b-4d15-a1e6-2bdeb9b7aeeb)
 
 #### Properties
 
