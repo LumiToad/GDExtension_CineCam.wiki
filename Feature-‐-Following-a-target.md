@@ -9,7 +9,8 @@ CamTarget:
 * [CamTarget3D](https://github.com/LumiToad/GDExtension_CineCam/wiki/CamTarget3D-class-reference-%E2%80%90-CineCam-wiki)
 
 A CineCam can follow a CamTarget. CamTarget nodes are a little bit different from VirtualCam nodes. \
-Imagine them as a "carrot on a stick". While a VirtualCam is supposed to be a "future setup" of a CineCam, a CamTarget is just a target.
+Imagine them as a "carrot on a stick". \
+While a VirtualCam is supposed to be a "future setup" of a CineCam, a CamTarget is just a target.
 
 2D \
 ![target2D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/0bc18a10-e634-425c-a87d-13405fbddf3c) \
