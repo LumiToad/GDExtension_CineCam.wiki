@@ -22,6 +22,12 @@ Using [CineCam3D.apply_vcam3d_data](https://github.com/LumiToad/GDExtension_Cine
 [CamSequence for a series of blends](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Using-CamSequence-for-a-series-of-blends) \
 [Setup virtual camera data for later use](https://github.com/LumiToad/GDExtension_CineCam/wiki/Feature-%E2%80%90-Setup-virtual-camera-data-for-later-use)
 
+<details>
+<summary>Inspector</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/d185bc6b-0402-4d5f-96cd-598d4bf218c6"></img>
+</details>
+
+
 #### Properties
 
 | Type | Property | Hint | 
