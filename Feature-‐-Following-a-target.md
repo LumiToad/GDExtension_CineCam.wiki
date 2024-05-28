@@ -30,4 +30,4 @@ For this feature, PRIO, PRIO_ONESHOT and PRIO_BLEND are irrelevant.
 <b>3D ONLY!</b>
 > In 3D space you have the option to assign a CamTarget to the CineCam3D target or look_at_target property! \
 > If look_at_target is assigned, the camera will look towards the assigned target and the rotation will blend! \
-> Set the speed on every axis to 100.0% to disable blend rotate instantly!
+> Set the speed on every axis to 100.0% to disable rotation blending instantly!
