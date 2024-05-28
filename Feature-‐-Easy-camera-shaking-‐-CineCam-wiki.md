@@ -14,7 +14,7 @@ You can also shake using zoom (2D) / FOV (3D) or with the camera rotation. \
 This allows for many effects, with configurable intensity, duration and interpolation.
 
 2D \
-![shake2D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/0645f7f7-64ff-49d6-bcb4-da0a04c026c4)
+![shake2D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/0645f7f7-64ff-49d6-bcb4-da0a04c026c4) \
 3D \
 ![shake3D](https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/3e5eddd0-e32d-4714-8111-67256ca49d4a)
 
