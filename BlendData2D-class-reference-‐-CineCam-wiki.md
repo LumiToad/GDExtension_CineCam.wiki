@@ -9,6 +9,11 @@ Blending data for the [CineCam2D](https://github.com/LumiToad/GDExtension_CineCa
 #### Links
 [Godot tweening cheat sheet](https://www.reddit.com/r/godot/comments/frqzup/godot_tweening_cheat_sheet/)
 
+<details>
+<summary>Inspector</summary>
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/ea7cceac-2ec5-4bba-8dad-8c314a0d6b5f"></img>
+</details>
+
 #### Properties
 
 | Type | Property | Hint | 
