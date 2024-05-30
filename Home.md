@@ -1,5 +1,7 @@
 Welcome to the wiki for the [GDExtension](https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/index.html) CineCam for the Godot game engine!
 
+<img src="https://github.com/LumiToad/GDExtension_CineCam/assets/129980440/64f31142-a6fe-4a3f-904a-bee4cbefa347" width="200" height="200"/>
+
 Developed for Godot Engine 4.2.2.<br />
 Available for Windows and Linux/Unix - 32/64 bit
 
