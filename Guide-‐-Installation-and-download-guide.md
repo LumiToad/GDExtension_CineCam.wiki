@@ -24,4 +24,7 @@ It is recommended to add the "help" folder to the "addons" folder of your projec
 Currently is not really possible to add documentation to the in-editor help. \
 That is why the "help" folder has a documentation of each class with the "H_" prefix included. \
 Press F1 and search for "H_CineCam2D" for example. \
-You will get the entire documentation of the actual node. 
+You will get the entire documentation of the actual node. \
+\
+NOTE: Sometimes the entries won't show up, even with the help files. \
+The only solution seems to be to relocate the help folder (and relocate it back). \
